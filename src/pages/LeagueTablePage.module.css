@@ -1,0 +1,13 @@
+.resetButton {
+  background: none;
+  border: none;
+  padding: var(--space-2) 0;
+  font: inherit;
+  font-weight: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.sortIconInactive {
+  color: var(--gray-8);
+}

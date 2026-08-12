@@ -1,0 +1,54 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--black-a8);
+  z-index: 50;
+  animation: fadeIn 150ms ease-out;
+}
+
+.drawer {
+  z-index: 51;
+  background: var(--color-panel-solid);
+  box-shadow: var(--shadow-6);
+  animation: slideIn 200ms ease-out;
+}
+
+.drawer:focus {
+  outline: none;
+}
+
+.link {
+  display: block;
+  padding: var(--space-3);
+  border-radius: var(--radius-3);
+  color: var(--gray-12);
+  text-decoration: none;
+}
+
+.link:hover {
+  background: var(--gray-a3);
+}
+
+.link[data-active="true"] {
+  background: var(--cyan-a4);
+  color: var(--cyan-12);
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
