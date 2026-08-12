@@ -12,7 +12,12 @@ static site on Vercel. **All UI text is in Norwegian.**
 
 ## Tech constraints
 
-- **Vite + React**, plain JS (no TypeScript unless you decide otherwise).
+- **Vite + React, TypeScript.** Everything — the app under `src/` and the
+  data-transform scripts under `scripts/` — is typed. **Never use `any`**;
+  `noImplicitAny` and Biome's `noExplicitAny` lint rule enforce this. For
+  untyped external input (e.g. `JSON.parse` results), use a single explicit
+  `as SomeInterface` assertion at the boundary and flow a real type from
+  there — don't declare a variable or parameter as `any`.
 - **No Tailwind.** Style with **CSS Modules** as the primary approach.
 - **Radix Themes** for basic UI components (buttons, nav, layout primitives,
   dark mode). It's a pre-styled layer on top of **Radix Primitives**
@@ -109,6 +114,11 @@ Verbatim, unmodified exports from VG's own API:
   timeline: matchId, side, minutes, minutesPlus).
 
 ### Derived layer (`src/data/`) — what the UI actually renders
+
+Each file under `src/data/stats/` has a matching TypeScript type at
+`src/types/stats/<name>.ts`, shared between the transform script that
+generates it and the React code that consumes it. See the
+`add-stat-transform` skill for the full recipe for adding a new stat.
 
 - `players.json` — `[{userId, rank, userName, totalPoints,
   totalCorrectPredictions, isAdmin}]` — **this is all the first page needs.**

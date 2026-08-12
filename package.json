@@ -5,11 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
     "lint": "biome lint .",
     "format": "biome format --write .",
     "check": "biome check --write .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "transform": "tsc --noEmit -p scripts/tsconfig.json && tsx scripts/run-transforms.ts"
   },
   "dependencies": {
     "@nivo/bar": "^0.99.0",
@@ -21,9 +23,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.8",
+    "@types/node": "^26.2.0",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.4",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
     "vite": "^8.2.0"
   }
 }

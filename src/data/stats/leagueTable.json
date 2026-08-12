@@ -1,0 +1,98 @@
+[
+  {
+    "userId": 266932,
+    "rank": 1,
+    "userName": "Bernd Thomas",
+    "totalPoints": 175,
+    "fulltreffer": 13,
+    "isAdmin": true
+  },
+  {
+    "userId": 8289974,
+    "rank": 2,
+    "userName": "Fredrik Klare",
+    "totalPoints": 164,
+    "fulltreffer": 13,
+    "isAdmin": false
+  },
+  {
+    "userId": 10254970,
+    "rank": 3,
+    "userName": "Tuva Rusaanes",
+    "totalPoints": 159,
+    "fulltreffer": 13,
+    "isAdmin": false
+  },
+  {
+    "userId": 8816309,
+    "rank": 4,
+    "userName": "Anne Mathilde Klare",
+    "totalPoints": 155,
+    "fulltreffer": 10,
+    "isAdmin": false
+  },
+  {
+    "userId": 6839083,
+    "rank": 5,
+    "userName": "Torill Hagen",
+    "totalPoints": 153,
+    "fulltreffer": 14,
+    "isAdmin": false
+  },
+  {
+    "userId": 12490218,
+    "rank": 6,
+    "userName": "Aron Breivold",
+    "totalPoints": 153,
+    "fulltreffer": 9,
+    "isAdmin": false
+  },
+  {
+    "userId": 171508,
+    "rank": 7,
+    "userName": "Bernd W G Klare",
+    "totalPoints": 152,
+    "fulltreffer": 7,
+    "isAdmin": false
+  },
+  {
+    "userId": 643505,
+    "rank": 8,
+    "userName": "Carl Garmann Clausen",
+    "totalPoints": 151,
+    "fulltreffer": 14,
+    "isAdmin": false
+  },
+  {
+    "userId": 3827743,
+    "rank": 9,
+    "userName": "Anna Lisa Klare",
+    "totalPoints": 149,
+    "fulltreffer": 10,
+    "isAdmin": false
+  },
+  {
+    "userId": 6522849,
+    "rank": 10,
+    "userName": "Torun Clausen",
+    "totalPoints": 144,
+    "fulltreffer": 7,
+    "isAdmin": false
+  },
+  {
+    "userId": 11248082,
+    "rank": 11,
+    "userName": "Einar Berle",
+    "totalPoints": 136,
+    "fulltreffer": 9,
+    "isAdmin": false
+  },
+  {
+    "userId": 10523972,
+    "rank": 12,
+    "userName": "Anna Berle",
+    "totalPoints": 119,
+    "fulltreffer": 7,
+    "isAdmin": false
+  }
+]
