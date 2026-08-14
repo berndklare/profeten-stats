@@ -1,10 +1,10 @@
-import * as Dialog from "@radix-ui/react-dialog";
+import * as RadixDialog from "@radix-ui/react-dialog";
 import { PersonIcon } from "@radix-ui/react-icons";
 import { Avatar, Button, Flex, Grid, Heading, Text } from "@radix-ui/themes";
 import { ROSTER } from "../../data/roster";
+import { Dialog } from "../Dialog/Dialog";
 import { HeaderIconButton } from "../HeaderIconButton/HeaderIconButton";
 import { useIdentity } from "../IdentityProvider/IdentityProvider";
-import { SlideOverPanel } from "../SlideOverPanel/SlideOverPanel";
 import styles from "./IdentityPicker.module.css";
 
 interface IdentityPickerProps {
@@ -31,10 +31,9 @@ export function IdentityPicker({ open, onOpenChange }: IdentityPickerProps) {
   }
 
   return (
-    <SlideOverPanel
+    <Dialog
       open={open}
       onOpenChange={onOpenChange}
-      side="bottom"
       trigger={
         <HeaderIconButton aria-label="Bytt person">
           {selected ? initials(selected.displayName) : <PersonIcon />}
@@ -42,18 +41,18 @@ export function IdentityPicker({ open, onOpenChange }: IdentityPickerProps) {
       }
     >
       <Flex direction="column" gap="1" mb="4">
-        <Dialog.Title asChild>
+        <RadixDialog.Title asChild>
           <Heading as="h2" size="4">
             {hasChosen ? "Bytt person" : "Hvem er du?"}
           </Heading>
-        </Dialog.Title>
-        <Dialog.Description asChild>
+        </RadixDialog.Title>
+        <RadixDialog.Description asChild>
           <Text size="2" color="gray">
             {hasChosen
               ? "Velg en annen deltaker — valget lagres i denne nettleseren."
               : "Velg deltakeren du er, så uthever vi dine tall i statistikken."}
           </Text>
-        </Dialog.Description>
+        </RadixDialog.Description>
       </Flex>
 
       <Grid columns="2" gap="2">
@@ -116,6 +115,6 @@ export function IdentityPicker({ open, onOpenChange }: IdentityPickerProps) {
           </Button>
         ) : null}
       </Flex>
-    </SlideOverPanel>
+    </Dialog>
   );
 }

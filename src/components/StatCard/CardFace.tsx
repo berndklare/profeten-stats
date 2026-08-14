@@ -42,7 +42,7 @@ export function CardFace({ side, onFlip, flipLabel }: CardFaceProps) {
           <ReloadIcon />
         </IconButton>
       </Flex>
-      <Box flexGrow="1" minHeight="0" overflowY="auto" width="100%" px="4">
+      <Box flexGrow="1" minHeight="0" overflowY="auto" width="100%">
         {side.children}
       </Box>
       {side.footer ? (

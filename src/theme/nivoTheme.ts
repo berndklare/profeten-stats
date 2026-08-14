@@ -50,7 +50,7 @@ export const nivoTheme: PartialTheme = {
   },
   crosshair: {
     line: {
-      stroke: "var(--cyan-9)",
+      stroke: "var(--accent-9)",
       strokeWidth: 1,
       strokeOpacity: 0.5,
       strokeDasharray: "6 6",

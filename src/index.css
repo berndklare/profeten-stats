@@ -18,3 +18,32 @@ body {
 #root {
   min-height: 100svh;
 }
+
+/*
+ * Shared chrome-bar treatment for the header and footer — a plain global
+ * class (not a CSS Module) because the two are unrelated components with no
+ * shared parent to hold a scoped class. `--chrome-button-bg`/`-fg` are
+ * mode-invariant on purpose (mixed toward literal white/black, not a Radix
+ * step) since no Radix token stays light in both modes; consumed by
+ * HeaderIconButton and Pager's nav buttons.
+ */
+.chromeBar {
+  background: linear-gradient(
+    175deg,
+    var(--accent-9) 0%,
+    color-mix(in srgb, var(--accent-9) 78%, black) 55%,
+    color-mix(in srgb, var(--accent-9) 60%, black) 100%
+  );
+  --chrome-button-bg: color-mix(in srgb, white 92%, var(--accent-9));
+  --chrome-button-fg: color-mix(in srgb, var(--accent-9) 62%, black);
+  --chrome-button-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+}
+
+.radix-themes.dark .chromeBar {
+  background: linear-gradient(
+    175deg,
+    color-mix(in srgb, var(--accent-9) 88%, black) 0%,
+    color-mix(in srgb, var(--accent-9) 65%, black) 55%,
+    color-mix(in srgb, var(--accent-9) 45%, black) 100%
+  );
+}

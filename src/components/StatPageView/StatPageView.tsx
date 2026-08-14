@@ -1,4 +1,4 @@
-import { Flex, Text } from "@radix-ui/themes";
+import { Box, Flex, Text } from "@radix-ui/themes";
 import { useNavigate } from "@tanstack/react-router";
 import { useCallback, useState } from "react";
 import { useKeyboardNavigation } from "../../hooks/useKeyboardNavigation";
@@ -12,7 +12,7 @@ import {
 } from "../../stats/statPages";
 import { IdentityPicker } from "../IdentityPicker/IdentityPicker";
 import { useIdentity } from "../IdentityProvider/IdentityProvider";
-import { JumpMenu } from "../JumpMenu/JumpMenu";
+import { JumpMenuPanel, JumpMenuTrigger } from "../JumpMenu/JumpMenu";
 import { PageDots } from "../PageDots/PageDots";
 import { Pager } from "../Pager/Pager";
 import styles from "./StatPageView.module.css";
@@ -54,35 +54,32 @@ export function StatPageView() {
 
   return (
     <Flex direction="column" height="100svh">
-      <Flex
-        asChild
-        align="center"
-        justify="between"
-        gap="3"
-        px="4"
-        py="3"
+      <Box
         position="sticky"
         top="0"
         style={{ zIndex: 10 }}
-        className={styles.header}
+        className="chromeBar"
       >
-        <header>
-          <JumpMenu
-            open={menuOpen}
-            onOpenChange={setMenuOpen}
-            currentSlug={page.slug}
-          />
-          <Flex direction="column" align="center" gap="0">
-            <Text size="3" weight="bold" className={styles.brandTitle}>
-              Garmannstun
-            </Text>
-            <Text size="1" className={styles.brandSubtitle}>
-              VM-tipping · 12 deltakere
-            </Text>
-          </Flex>
-          <IdentityPicker open={pickerOpen} onOpenChange={setPickerOpen} />
-        </header>
-      </Flex>
+        <Flex asChild align="center" justify="between" gap="3" px="4" py="3">
+          <header>
+            <JumpMenuTrigger onClick={() => setMenuOpen((open) => !open)} />
+            <Flex direction="column" align="center" gap="0">
+              <Text size="3" weight="bold" className={styles.brandTitle}>
+                Garmannstun
+              </Text>
+              <Text size="1" className={styles.brandSubtitle}>
+                VM-tipping · 12 deltakere
+              </Text>
+            </Flex>
+            <IdentityPicker open={pickerOpen} onOpenChange={setPickerOpen} />
+          </header>
+        </Flex>
+        <JumpMenuPanel
+          open={menuOpen}
+          currentSlug={page.slug}
+          onNavigate={() => setMenuOpen(false)}
+        />
+      </Box>
       <Flex
         direction="column"
         flexGrow="1"

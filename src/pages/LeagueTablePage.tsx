@@ -1,4 +1,3 @@
-import { ResponsiveBar } from "@nivo/bar";
 import {
   CaretSortIcon,
   ChevronDownIcon,
@@ -7,12 +6,10 @@ import {
 import { Box, Flex, Table, Text } from "@radix-ui/themes";
 import { useMemo, useState } from "react";
 import { useIdentity } from "../components/IdentityProvider/IdentityProvider";
+import { RankedBarChart } from "../components/RankedBarChart/RankedBarChart";
 import { StatCard, type StatCardSide } from "../components/StatCard/StatCard";
-import { useTheme } from "../components/ThemeProvider/ThemeProvider";
 import { getPlayerDisplayName } from "../data/playerNames";
 import leagueTable from "../data/stats/leagueTable.json";
-import { getEmphasisColors } from "../theme/nivoPalette";
-import { nivoTheme } from "../theme/nivoTheme";
 import type { LeagueTableRow } from "../types/stats/leagueTable";
 import styles from "./LeagueTablePage.module.css";
 
@@ -25,20 +22,15 @@ const displayRows: DisplayRow[] = (leagueTable as LeagueTableRow[]).map(
   }),
 );
 
-type SortColumn = "rank" | "displayName" | "totalPoints" | "fulltreffer";
+type SortColumn = "totalPoints" | "fulltreffer";
 type SortDirection = "asc" | "desc";
 
 const DEFAULT_DIRECTION: Record<SortColumn, SortDirection> = {
-  rank: "asc",
-  displayName: "asc",
   totalPoints: "desc",
   fulltreffer: "desc",
 };
 
 function compareRows(a: DisplayRow, b: DisplayRow, column: SortColumn): number {
-  if (column === "displayName") {
-    return a.displayName.localeCompare(b.displayName, "no");
-  }
   return a[column] - b[column];
 }
 
@@ -83,7 +75,7 @@ function SortButton({
 
 function ariaSortFor(
   column: SortColumn,
-  sortColumn: SortColumn,
+  sortColumn: SortColumn | null,
   sortDirection: SortDirection,
 ): "ascending" | "descending" | "none" {
   if (column !== sortColumn) {
@@ -105,12 +97,14 @@ function topFulltrefferRow(rows: DisplayRow[]): DisplayRow {
 
 export function LeagueTablePage() {
   const [flipped, setFlipped] = useState(false);
-  const [sortColumn, setSortColumn] = useState<SortColumn>("rank");
+  const [sortColumn, setSortColumn] = useState<SortColumn | null>(null);
   const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
-  const { theme } = useTheme();
   const { selectedUserId } = useIdentity();
 
   const sortedRows = useMemo(() => {
+    if (sortColumn === null) {
+      return displayRows;
+    }
     const directionMultiplier = sortDirection === "asc" ? 1 : -1;
     return [...displayRows].sort(
       (a, b) => compareRows(a, b, sortColumn) * directionMultiplier,
@@ -126,17 +120,8 @@ export function LeagueTablePage() {
     }
   }
 
-  const emphasis = getEmphasisColors(theme);
   const spread = pointsSpread(displayRows);
   const topFulltreffer = topFulltrefferRow(displayRows);
-
-  const chartData = [...displayRows]
-    .sort((a, b) => a.totalPoints - b.totalPoints)
-    .map((row) => ({
-      player: row.displayName,
-      points: row.totalPoints,
-      isYou: row.userId === selectedUserId ? 1 : 0,
-    }));
 
   const front: StatCardSide = {
     preheader: "Sluttstilling",
@@ -148,36 +133,20 @@ export function LeagueTablePage() {
       </Text>
     ),
     children: (
-      <Box height="100%" minHeight="280px">
-        <ResponsiveBar
-          data={chartData}
-          keys={["points"]}
-          indexBy="player"
-          layout="horizontal"
-          margin={{ top: 8, right: 32, bottom: 24, left: 110 }}
-          padding={0.35}
-          borderRadius={4}
-          colors={(bar) =>
-            bar.data.isYou === 1 ? emphasis.accent : emphasis.muted
-          }
-          theme={nivoTheme}
-          enableGridX
-          enableGridY={false}
-          axisLeft={{ tickSize: 0 }}
-          axisBottom={{ tickValues: 4 }}
-          label={(bar) => (bar.data.isYou === 1 ? String(bar.value) : "")}
-          labelPosition="end"
-          role="img"
-          ariaLabel="Poengsum per deltaker"
-        />
-      </Box>
+      <RankedBarChart
+        items={displayRows}
+        getValue={(row) => row.totalPoints}
+        getLabel={(row) => row.displayName}
+        isActive={(row) => row.userId === selectedUserId}
+        ariaLabel="Poengsum per deltaker"
+      />
     ),
   };
 
   const back: StatCardSide = {
     preheader: "Full tabell",
     header: "Ligatabell",
-    description: "Sorter etter plass, spiller, poeng eller fulltreffere.",
+    description: "Sorter etter poeng eller fulltreffere.",
     footer: (
       <Text size="1" color="gray">
         Flest fulltreffere: {topFulltreffer.displayName} (
@@ -186,33 +155,11 @@ export function LeagueTablePage() {
     ),
     children: (
       <Box overflowX="auto" width="100%">
-        <Table.Root variant="surface" style={{ width: "100%" }}>
+        <Table.Root variant="ghost" size="1" style={{ width: "100%" }}>
           <Table.Header>
             <Table.Row>
-              <Table.ColumnHeaderCell
-                aria-sort={ariaSortFor("rank", sortColumn, sortDirection)}
-              >
-                <SortButton
-                  label="Plass"
-                  active={sortColumn === "rank"}
-                  direction={sortDirection}
-                  onClick={() => handleSort("rank")}
-                />
-              </Table.ColumnHeaderCell>
-              <Table.ColumnHeaderCell
-                aria-sort={ariaSortFor(
-                  "displayName",
-                  sortColumn,
-                  sortDirection,
-                )}
-              >
-                <SortButton
-                  label="Spiller"
-                  active={sortColumn === "displayName"}
-                  direction={sortDirection}
-                  onClick={() => handleSort("displayName")}
-                />
-              </Table.ColumnHeaderCell>
+              <Table.ColumnHeaderCell>Plass</Table.ColumnHeaderCell>
+              <Table.ColumnHeaderCell>Spiller</Table.ColumnHeaderCell>
               <Table.ColumnHeaderCell
                 justify="end"
                 aria-sort={ariaSortFor(

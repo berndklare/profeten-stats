@@ -33,9 +33,15 @@ static site on Vercel. **All UI text is in Norwegian.**
       piece of UI needs real custom styling, drop down to raw **Radix
       Primitives** (`@radix-ui/react-*`, fully unstyled) and style it with a
       CSS Module instead. When two or more places need the same such custom
-      styling (e.g. the hamburger drawer and the identity picker both being
-      "a raw Dialog styled as a sliding panel"), extract **one** shared
-      component (`SlideOverPanel`) rather than duplicating the CSS.
+      styling, extract **one** shared component rather than duplicating the
+      CSS — e.g. `Dialog` (`src/components/Dialog/`) is the one generic,
+      fully-styled centered-modal wrapper around raw `@radix-ui/react-dialog`;
+      every feature-specific dialog (e.g. `IdentityPicker`) builds on it
+      rather than restyling `Dialog.Content` itself. Not every overlay is a
+      Dialog, though — the hamburger menu is a plain expanding `<div>`
+      (`JumpMenuPanel`, `max-height` transition) living inside the header's
+      own `chromeBar` background, not a portal/overlay, because it's meant to
+      feel like the header itself growing, not a floating panel over the page.
     - Dark mode: wrap the app in `<Theme appearance={theme}>` and drive
       `theme` (`"light" | "dark"`) from the same state/localStorage toggle the
       prototype already used. Radix Themes doesn't auto-detect system
@@ -190,10 +196,9 @@ Two related, established conventions every stat page should follow:
 ## Page 1 (built): Ligatabell (league table)
 
 Presented as a `StatCard` (built on the generic `FlipableCard`, see below):
-front face is a horizontal bar chart of total points per player
-(`@nivo/bar`, "emphasis" coloring — the current identity's bar in the accent
-color, the rest in a de-emphasis gray, per the `dataviz` skill), back face is
-the sortable table (rank/name/points/fulltreffer, click-to-sort headers).
+front face is a `RankedBarChart` of total points per player (see below), back
+face is the table (rank/name/points/fulltreffer; only Poeng/Fulltreffere are
+sortable — rank/name order never needed a click since it matches the default).
 This is the first entry in the pager and the first entry in the jump-menu.
 `players.json` in the data-model description above is superseded by
 `src/data/stats/leagueTable.json`/`LeagueTableRow` — that's the real,
@@ -204,10 +209,15 @@ current data source for this page.
 Each of these should be presented the same way Ligatabell is: a `StatCard`
 (`src/components/StatCard/`) with a chart front and a data-table back, using
 `FlipableCard` for the flip mechanic — don't build a bespoke card shell per
-stat. Follow the `dataviz` skill when choosing the front chart's form/color
-(it dictated "emphasis" coloring — one accent hue + gray — for Ligatabell's
-bar chart, not a categorical palette; a different stat's shape may call for
-something else, decide per-chart, don't assume emphasis is always right).
+stat. **For any ranked bar chart** (one value per player/item, ordered),
+use `RankedBarChart` (`src/components/RankedBarChart/`) — it already wires
+theme, the light-at-top/dark-at-bottom rank coloring, and the current
+identity's highlight, so no chart should hand-roll `ResponsiveBar` coloring
+itself; extend `RankedBarChart`'s props if a future case needs something it
+doesn't support yet, don't duplicate its coloring logic inline. For a
+genuinely different chart shape (not a ranked bar list), follow the
+`dataviz` skill fresh for that form/color choice — don't assume every future
+chart is a ranked bar list.
 
 1. **Longest fulltreffer streak** per player, with the start/end match.
    Missing predictions break a streak.

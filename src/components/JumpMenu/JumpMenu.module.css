@@ -1,21 +1,38 @@
+.panel {
+  overflow: hidden;
+  transition: max-height 0.34s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.panelHeading {
+  color: white;
+}
+
+.panelSubtext {
+  color: rgba(255, 255, 255, 0.72);
+}
+
 .link {
   display: block;
   padding: var(--space-3);
   border-radius: var(--radius-3);
-  color: var(--gray-12);
+  color: rgba(255, 255, 255, 0.92);
   text-decoration: none;
 }
 
 .link:hover {
-  background: var(--gray-a3);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .link[data-active="true"] {
-  background: var(--accent-a4);
-  color: var(--accent-12);
-  font-weight: 500;
+  background: rgba(255, 255, 255, 0.22);
+  color: white;
+  font-weight: 600;
 }
 
 .themeRow {
-  border-top: 1px solid var(--gray-a4);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.themeRowText {
+  color: white;
 }

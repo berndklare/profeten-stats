@@ -1,5 +1,5 @@
 import { ChevronLeftIcon, ChevronRightIcon } from "@radix-ui/react-icons";
-import { Button, Flex, Text } from "@radix-ui/themes";
+import { Flex } from "@radix-ui/themes";
 import styles from "./Pager.module.css";
 
 interface PagerProps {
@@ -20,18 +20,18 @@ export function Pager({ currentIndex, total, onPrev, onNext }: PagerProps) {
       py="3"
       position="sticky"
       bottom="0"
-      className={styles.pager}
+      className="chromeBar"
     >
       <nav aria-label="Sidenavigasjon">
-        <Button variant="soft" size="3" onClick={onPrev}>
+        <button type="button" className={styles.navButton} onClick={onPrev}>
           <ChevronLeftIcon /> Forrige
-        </Button>
-        <Text size="2" color="gray">
+        </button>
+        <span className={styles.counter}>
           {currentIndex + 1} / {total}
-        </Text>
-        <Button variant="soft" size="3" onClick={onNext}>
+        </span>
+        <button type="button" className={styles.navButton} onClick={onNext}>
           Neste <ChevronRightIcon />
-        </Button>
+        </button>
       </nav>
     </Flex>
   );
