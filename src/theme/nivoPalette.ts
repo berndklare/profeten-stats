@@ -32,3 +32,24 @@ const CATEGORICAL_HEX = [
 export function getNivoColors(_theme: ThemeMode): string[] {
   return CATEGORICAL_HEX;
 }
+
+/**
+ * "Emphasis" colors (dataviz skill: one series is the point, rest are
+ * context → 1 accent hue + gray, not a categorical palette). Used for the
+ * league-table points chart to highlight the current user's bar. Values
+ * are literal hex for the same `d3-color` reason as `CATEGORICAL_HEX`.
+ * `accent` (teal-9) is mode-invariant; `muted` uses gray-9, the lightest
+ * gray step that still clears the ≥3:1 mark-vs-surface contrast check in
+ * both modes (verified: gray-8 does not, in either mode).
+ */
+const EMPHASIS_HEX: Record<ThemeMode, { accent: string; muted: string }> = {
+  light: { accent: "#12a594", muted: "#8d8d8d" },
+  dark: { accent: "#12a594", muted: "#6e6e6e" },
+};
+
+export function getEmphasisColors(theme: ThemeMode): {
+  accent: string;
+  muted: string;
+} {
+  return EMPHASIS_HEX[theme];
+}

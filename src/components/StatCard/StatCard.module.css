@@ -1,0 +1,10 @@
+.preheader {
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent-11);
+}
+
+.faceFooter {
+  border-top: 1px solid var(--gray-a4);
+  background: var(--gray-a2);
+}

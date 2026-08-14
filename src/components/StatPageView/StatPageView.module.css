@@ -1,4 +1,16 @@
 .header {
-  background: var(--color-panel-solid);
-  border-bottom: 1px solid var(--gray-a5);
+  background: linear-gradient(
+    175deg,
+    var(--accent-9) 0%,
+    color-mix(in srgb, var(--accent-9) 78%, black) 55%,
+    color-mix(in srgb, var(--accent-9) 60%, black) 100%
+  );
+}
+
+.brandTitle {
+  color: white;
+}
+
+.brandSubtitle {
+  color: rgba(255, 255, 255, 0.72);
 }

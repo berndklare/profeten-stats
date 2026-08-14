@@ -54,7 +54,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   return (
     <ThemeContext.Provider value={{ theme, toggleTheme, portalContainer }}>
       <Theme
-        accentColor="cyan"
+        accentColor="teal"
         radius="full"
         scaling="100%"
         panelBackground="solid"

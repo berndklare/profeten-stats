@@ -1,0 +1,24 @@
+.entry {
+  border: 1px solid var(--gray-a5);
+  border-radius: var(--radius-4);
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  min-width: 0;
+}
+
+.entry[data-active="true"] {
+  background: var(--accent-a3);
+  border-color: var(--accent-a6);
+}
+
+.entryName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.pickerFooter {
+  border-top: 1px solid var(--gray-a4);
+}

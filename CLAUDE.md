@@ -32,12 +32,40 @@ static site on Vercel. **All UI text is in Norwegian.**
       (`<Theme accentColor radius scaling ...>`) over fighting its CSS. If a
       piece of UI needs real custom styling, drop down to raw **Radix
       Primitives** (`@radix-ui/react-*`, fully unstyled) and style it with a
-      CSS Module instead.
+      CSS Module instead. When two or more places need the same such custom
+      styling (e.g. the hamburger drawer and the identity picker both being
+      "a raw Dialog styled as a sliding panel"), extract **one** shared
+      component (`SlideOverPanel`) rather than duplicating the CSS.
     - Dark mode: wrap the app in `<Theme appearance={theme}>` and drive
       `theme` (`"light" | "dark"`) from the same state/localStorage toggle the
       prototype already used. Radix Themes doesn't auto-detect system
       preference — it just needs `appearance` (or a `light`/`dark` class higher
       in the tree) kept in sync with our own toggle.
+    - **Styling priority order**: (1) a Radix Themes component's own props;
+      (2) if the piece is a plain container/layout concern (flex, gap,
+      padding, position, overflow, sizing), Radix's layout-prop system on
+      `Box`/`Flex`/`Grid`/`Container` — these accept `position`, `inset`,
+      `top`/`right`/`bottom`/`left`, `overflow`/`overflowX`/`overflowY`,
+      `flexBasis`/`flexShrink`/`flexGrow`, `width`/`height`/`min*`/`max*`
+      (arbitrary CSS strings, not just tokens), and `p`/`px`/`py`/`pt`/`pr`/
+      `pb`/`pl`; `Flex` additionally has `direction`/`align`/`justify`/`gap`.
+      `asChild` attaches these to a semantic element (`<nav>`, `<header>`) or
+      a raw Primitive (`Dialog.Content`, `Dialog.Title`) instead of adding an
+      extra wrapper div; (3) only write a CSS Module for what has no prop
+      equivalent — `background`, `border`/`box-shadow`, `z-index`,
+      `@keyframes`, pseudo-class or `[data-*]`-attribute selectors, native-
+      element chrome resets (a plain `<button>` needs its own reset CSS
+      class, e.g. `LeagueTablePage`'s sortable-header buttons). Don't reach
+      for a CSS Module out of habit — check whether a prop already does it.
+    - **Accent color is a single-place setting**: `accentColor="teal"` on
+      `<Theme>` (`ThemeProvider.tsx`) is the only place the app's accent hue
+      is chosen. Every custom CSS rule must reference Radix's **generic**
+      alias tokens — `var(--accent-9)`, `var(--accent-11)`, `var(--accent-a3)`,
+      etc. — never a literal hue name like `var(--teal-9)` or `var(--cyan-9)`;
+      the generic aliases repoint automatically when `accentColor` changes,
+      literal hue names don't. Deriving a shade that has no direct Radix step
+      (e.g. a decorative gradient) should use `color-mix(in srgb, var(--accent-9) 80% black)`
+      off an accent variable, not a hardcoded hex.
 - **Nivo** (`@nivo/bump`, `@nivo/bar`, `@nivo/line`, etc.) for charts —
   chosen specifically because `@nivo/bump` is built for visualizing rank
   changes over a sequence, which fits the "league table over time" feature.
@@ -139,14 +167,47 @@ generates it and the React code that consumes it. See the
   lost when a goal in the 90th minute / 2nd-half stoppage time changed a
   match's outcome after a player already "had it right."
 
-## Page 1 (build this now): Ligatabell (league table)
+## Display names and identity
 
-A table of all 12 players sorted by rank: rank, name, total points, total
-correct predictions (`players.json` is the entire data need). Norwegian
-column headers (e.g. "Plass", "Spiller", "Poeng", "Treff"). This is the first
-entry in the accordion/pager and the first entry in the jump-menu.
+Two related, established conventions every stat page should follow:
+
+- **Display names**: never render a raw `userName` from `leagueTable.json`
+  directly. Always go through `getPlayerDisplayName(userId, fallbackName)`
+  (`src/data/playerNames.ts`), which reads the hand-maintained override file
+  `src/data/playerNames.json` (a flat `userId → displayName` map the project
+  owner edits directly, no code changes needed). `src/data/roster.ts` exposes
+  the resulting `{userId, displayName}[]` for anything that just needs the
+  roster, not full row data.
+- **Identity ("who are you")**: `useIdentity()` (`IdentityProvider`) exposes
+  `selectedUserId`/`hasChosen`/`setIdentity`, backed by localStorage
+  (`profeten-identity`) and cross-tab synced. The header's avatar button
+  (`IdentityPicker`) lets the user pick which of the 12 real players they
+  are, auto-opening on first visit until a choice is made. Any stat that
+  shows per-player rows should highlight the selected player's row/mark —
+  the established pattern is a `data-own-row="true"` attribute driving a
+  CSS rule (`var(--accent-a3)` background), as done in `LeagueTablePage`.
+
+## Page 1 (built): Ligatabell (league table)
+
+Presented as a `StatCard` (built on the generic `FlipableCard`, see below):
+front face is a horizontal bar chart of total points per player
+(`@nivo/bar`, "emphasis" coloring — the current identity's bar in the accent
+color, the rest in a de-emphasis gray, per the `dataviz` skill), back face is
+the sortable table (rank/name/points/fulltreffer, click-to-sort headers).
+This is the first entry in the pager and the first entry in the jump-menu.
+`players.json` in the data-model description above is superseded by
+`src/data/stats/leagueTable.json`/`LeagueTableRow` — that's the real,
+current data source for this page.
 
 ## Stats to add later (documented now, not built yet)
+
+Each of these should be presented the same way Ligatabell is: a `StatCard`
+(`src/components/StatCard/`) with a chart front and a data-table back, using
+`FlipableCard` for the flip mechanic — don't build a bespoke card shell per
+stat. Follow the `dataviz` skill when choosing the front chart's form/color
+(it dictated "emphasis" coloring — one accent hue + gray — for Ligatabell's
+bar chart, not a categorical palette; a different stat's shape may call for
+something else, decide per-chart, don't assume emphasis is always right).
 
 1. **Longest fulltreffer streak** per player, with the start/end match.
    Missing predictions break a streak.

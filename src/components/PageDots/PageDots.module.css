@@ -1,0 +1,14 @@
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--gray-6);
+  transition:
+    width 0.25s,
+    background 0.25s;
+}
+
+.dot[data-active="true"] {
+  width: 18px;
+  background: var(--accent-9);
+}

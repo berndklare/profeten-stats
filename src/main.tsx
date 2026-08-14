@@ -3,6 +3,7 @@ import "./index.css";
 import { RouterProvider } from "@tanstack/react-router";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { IdentityProvider } from "./components/IdentityProvider/IdentityProvider";
 import { ThemeProvider } from "./components/ThemeProvider/ThemeProvider";
 import { router } from "./router";
 
@@ -14,7 +15,9 @@ if (!rootElement) {
 createRoot(rootElement).render(
   <StrictMode>
     <ThemeProvider>
-      <RouterProvider router={router} />
+      <IdentityProvider>
+        <RouterProvider router={router} />
+      </IdentityProvider>
     </ThemeProvider>
   </StrictMode>,
 );

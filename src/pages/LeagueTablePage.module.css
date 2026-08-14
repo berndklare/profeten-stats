@@ -11,3 +11,8 @@
 .sortIconInactive {
   color: var(--gray-8);
 }
+
+.row[data-own-row="true"] {
+  background: var(--accent-a3);
+  font-weight: 600;
+}

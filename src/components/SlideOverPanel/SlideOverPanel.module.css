@@ -1,0 +1,54 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--black-a8);
+  z-index: 50;
+  animation: fadeIn 150ms ease-out;
+}
+
+.panel {
+  z-index: 51;
+  background: var(--color-panel-solid);
+  box-shadow: var(--shadow-6);
+}
+
+.panel:focus {
+  outline: none;
+}
+
+.panel[data-side="right"] {
+  border-radius: var(--radius-4) 0 0 var(--radius-4);
+  animation: slideInRight 200ms ease-out;
+}
+
+.panel[data-side="bottom"] {
+  border-radius: var(--radius-5) var(--radius-5) 0 0;
+  animation: slideInUp 200ms ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
