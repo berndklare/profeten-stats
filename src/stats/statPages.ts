@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import { AccumulatedPointsPage } from "../pages/AccumulatedPointsPage";
 import { ComingSoonPage } from "../pages/ComingSoonPage";
 import { LeagueOverTimePage } from "../pages/LeagueOverTimePage";
 import { LeagueTablePage } from "../pages/LeagueTablePage";
@@ -15,6 +16,11 @@ export const STAT_PAGES: StatPage[] = [
     slug: "tabell-over-tid",
     titleNo: "Tabell over tid",
     Component: LeagueOverTimePage,
+  },
+  {
+    slug: "poengutvikling",
+    titleNo: "Poengutvikling",
+    Component: AccumulatedPointsPage,
   },
   { slug: "kommer-snart", titleNo: "Kommer snart", Component: ComingSoonPage },
 ];

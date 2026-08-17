@@ -31,7 +31,7 @@ for (const row of standings) {
 }
 
 const LAST_MATCH_NUMBER = matches.length;
-const PLAY_INTERVAL_MS = 350;
+const PLAY_INTERVAL_MS = 500;
 
 type DisplayRow = OverTimeStanding & { displayName: string };
 type SortColumn = "cumulativePoints" | "fulltreffer";
