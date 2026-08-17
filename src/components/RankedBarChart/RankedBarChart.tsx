@@ -76,7 +76,7 @@ export function RankedBarChart<T>({
   }
 
   return (
-    <Box height="100%" px="4" overflow="hidden">
+    <Box height="100%" px="4" pb="4" overflow="hidden">
       <ResponsiveBar
         data={data}
         keys={["value"]}

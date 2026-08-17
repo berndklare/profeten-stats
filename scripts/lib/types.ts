@@ -45,3 +45,32 @@ export interface TransformResult<T> {
 }
 
 export type Transform<T> = () => Promise<TransformResult<T>>;
+
+export interface TournamentInfo {
+  phase: string;
+  stage?: string;
+  round?: string;
+}
+
+export interface EventEntry {
+  id: number;
+  startDate: string;
+  participantIds: number[];
+  tournament: TournamentInfo;
+  details: {
+    predictionsGame?: {
+      awardModifier?: number;
+    };
+  };
+}
+
+export interface ParticipantEntry {
+  id: number;
+  name: string;
+  shortName: string;
+}
+
+export interface ScheduleFile {
+  events: Record<string, EventEntry>;
+  participants: Record<string, ParticipantEntry>;
+}

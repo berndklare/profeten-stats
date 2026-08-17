@@ -7,31 +7,55 @@ import type { ThemeMode } from "../components/ThemeProvider/ThemeProvider";
  * Nivo runs them through `d3-color` for color math, which can't resolve
  * CSS custom properties.
  *
- * Sampled from Radix Colors' step 9 ("solid") for each hue, which is
- * mode-invariant by design in Radix's scales, so the same values read
- * well on both light and dark backgrounds. Kept as a per-mode getter
- * anyway so a future hue-specific light/dark tweak doesn't change the
- * call sites.
- *
- * Forward-looking scaffolding: no chart uses this yet (Ligatabell's bar
- * chart uses the ordinal `getRankedBarPalette` below instead, since it's
- * ranking one series, not distinguishing several). Revisit alongside the
- * `dataviz` guidance when a genuinely categorical chart (e.g. the
- * multi-player trend line) is built.
+ * Fixed 8-hue order from the `dataviz` skill's validated reference
+ * palette (`node scripts/validate_palette.js`) — light passes chroma
+ * floor/CVD-separation/normal-vision-floor, worst adjacent ΔE 9.1
+ * (light) / 8.4 (dark); three light-mode slots (aqua/orange/yellow) sit
+ * below 3:1 contrast, which is why any chart using this palette must
+ * ship the "relief" the skill requires: visible direct labels or a
+ * table view, never color alone. The dark column is the same eight hues
+ * stepped for the dark surface, not a separate palette. Order is the
+ * CVD-safety mechanism — never cycle/reorder it per chart.
  */
-const CATEGORICAL_HEX = [
-  "#00a2c7", // cyan-9
-  "#0090ff", // blue-9
-  "#8e4ec6", // purple-9
-  "#d6409f", // pink-9
-  "#f76b15", // orange-9
-  "#30a46c", // green-9
-  "#ffc53d", // amber-9
-  "#e5484d", // red-9
-];
+const CATEGORICAL_HEX: Record<ThemeMode, string[]> = {
+  light: [
+    "#2a78d6", // blue
+    "#eb6834", // orange
+    "#1baf7a", // aqua
+    "#eda100", // yellow
+    "#e87ba4", // magenta
+    "#008300", // green
+    "#4a3aa7", // violet
+    "#e34948", // red
+  ],
+  dark: [
+    "#3987e5",
+    "#d95926",
+    "#199e70",
+    "#c98500",
+    "#d55181",
+    "#008300",
+    "#9085e9",
+    "#e66767",
+  ],
+};
 
-export function getNivoColors(_theme: ThemeMode): string[] {
-  return CATEGORICAL_HEX;
+export function getNivoColors(theme: ThemeMode): string[] {
+  return CATEGORICAL_HEX[theme];
+}
+
+const MUTE_TARGET = "#898781"; // dataviz skill's mode-invariant muted-ink token
+
+/**
+ * De-emphasized variant of each categorical hue — same order/length as
+ * `getNivoColors`, each slot blended toward a neutral gray rather than
+ * flattened to one shared gray, so de-emphasized series (e.g.
+ * `LeagueBumpChart`'s non-active lines once an identity is selected)
+ * stay distinguishable from each other while still visibly stepping
+ * back from a fully "active" mark.
+ */
+export function getMutedNivoColors(theme: ThemeMode): string[] {
+  return CATEGORICAL_HEX[theme].map((hex) => lerpHex(hex, MUTE_TARGET, 0.8));
 }
 
 interface RgbColor {
@@ -79,6 +103,16 @@ const RANK_ANCHORS: Record<ThemeMode, { light: string; dark: string }> = {
 
 const ACTIVE_FILL = "#eafbf7";
 const ACTIVE_BORDER = "#12a594"; // teal-9, mode-invariant
+
+/**
+ * The mode-invariant "this is you" accent, shared by every chart that
+ * marks an identity's own mark distinctly from the rest of its data
+ * colors (see `RankedBarChart`'s `activeBorder`, and the equivalent use
+ * in `LeagueBumpChart`).
+ */
+export function getActiveAccentHex(): string {
+  return ACTIVE_BORDER;
+}
 
 export interface RankedBarPalette {
   colorForRank: (index: number, total: number) => string;

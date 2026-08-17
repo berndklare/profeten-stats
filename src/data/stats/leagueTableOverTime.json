@@ -1,0 +1,9574 @@
+{
+  "matches": [
+    {
+      "matchNumber": 1,
+      "matchId": 729560,
+      "startDate": "2026-06-11T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "MEX",
+      "awayCode": "RSA"
+    },
+    {
+      "matchNumber": 2,
+      "matchId": 729655,
+      "startDate": "2026-06-12T02:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "KOR",
+      "awayCode": "CZE"
+    },
+    {
+      "matchNumber": 3,
+      "matchId": 729645,
+      "startDate": "2026-06-12T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "CAN",
+      "awayCode": "BIH"
+    },
+    {
+      "matchNumber": 4,
+      "matchId": 729568,
+      "startDate": "2026-06-13T01:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "USA",
+      "awayCode": "PAR"
+    },
+    {
+      "matchNumber": 5,
+      "matchId": 729559,
+      "startDate": "2026-06-13T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "QAT",
+      "awayCode": "SUI"
+    },
+    {
+      "matchNumber": 6,
+      "matchId": 729579,
+      "startDate": "2026-06-13T22:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "BRA",
+      "awayCode": "MAR"
+    },
+    {
+      "matchNumber": 7,
+      "matchId": 729586,
+      "startDate": "2026-06-14T01:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "HTI",
+      "awayCode": "SCO"
+    },
+    {
+      "matchNumber": 8,
+      "matchId": 729651,
+      "startDate": "2026-06-14T04:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "AUS",
+      "awayCode": "TUR"
+    },
+    {
+      "matchNumber": 9,
+      "matchId": 729609,
+      "startDate": "2026-06-14T17:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "GER",
+      "awayCode": "CUW"
+    },
+    {
+      "matchNumber": 10,
+      "matchId": 729563,
+      "startDate": "2026-06-14T20:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "NED",
+      "awayCode": "JPN"
+    },
+    {
+      "matchNumber": 11,
+      "matchId": 729600,
+      "startDate": "2026-06-14T23:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "CIV",
+      "awayCode": "ECU"
+    },
+    {
+      "matchNumber": 12,
+      "matchId": 729649,
+      "startDate": "2026-06-15T02:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "SWE",
+      "awayCode": "TUN"
+    },
+    {
+      "matchNumber": 13,
+      "matchId": 729562,
+      "startDate": "2026-06-15T16:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "ESP",
+      "awayCode": "CPV"
+    },
+    {
+      "matchNumber": 14,
+      "matchId": 729585,
+      "startDate": "2026-06-15T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "BEL",
+      "awayCode": "EGY"
+    },
+    {
+      "matchNumber": 15,
+      "matchId": 729570,
+      "startDate": "2026-06-15T22:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "KSA",
+      "awayCode": "URU"
+    },
+    {
+      "matchNumber": 16,
+      "matchId": 729574,
+      "startDate": "2026-06-16T01:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "IRN",
+      "awayCode": "NZL"
+    },
+    {
+      "matchNumber": 17,
+      "matchId": 729606,
+      "startDate": "2026-06-16T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "FRA",
+      "awayCode": "SEN"
+    },
+    {
+      "matchNumber": 18,
+      "matchId": 729658,
+      "startDate": "2026-06-16T22:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "IRQ",
+      "awayCode": "NOR"
+    },
+    {
+      "matchNumber": 19,
+      "matchId": 729589,
+      "startDate": "2026-06-17T01:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "ARG",
+      "awayCode": "DZA"
+    },
+    {
+      "matchNumber": 20,
+      "matchId": 729588,
+      "startDate": "2026-06-17T04:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "AUT",
+      "awayCode": "JOR"
+    },
+    {
+      "matchNumber": 21,
+      "matchId": 729659,
+      "startDate": "2026-06-17T17:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "POR",
+      "awayCode": "COD"
+    },
+    {
+      "matchNumber": 22,
+      "matchId": 729599,
+      "startDate": "2026-06-17T20:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "ENG",
+      "awayCode": "CRO"
+    },
+    {
+      "matchNumber": 23,
+      "matchId": 729592,
+      "startDate": "2026-06-17T23:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "GHA",
+      "awayCode": "PAN"
+    },
+    {
+      "matchNumber": 24,
+      "matchId": 729598,
+      "startDate": "2026-06-18T02:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "UZB",
+      "awayCode": "COL"
+    },
+    {
+      "matchNumber": 25,
+      "matchId": 729650,
+      "startDate": "2026-06-18T16:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "CZE",
+      "awayCode": "RSA"
+    },
+    {
+      "matchNumber": 26,
+      "matchId": 729656,
+      "startDate": "2026-06-18T19:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "SUI",
+      "awayCode": "BIH"
+    },
+    {
+      "matchNumber": 27,
+      "matchId": 729565,
+      "startDate": "2026-06-18T22:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "CAN",
+      "awayCode": "QAT"
+    },
+    {
+      "matchNumber": 28,
+      "matchId": 729558,
+      "startDate": "2026-06-19T01:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "MEX",
+      "awayCode": "KOR"
+    },
+    {
+      "matchNumber": 29,
+      "matchId": 729566,
+      "startDate": "2026-06-19T19:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "USA",
+      "awayCode": "AUS"
+    },
+    {
+      "matchNumber": 30,
+      "matchId": 729583,
+      "startDate": "2026-06-19T22:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "SCO",
+      "awayCode": "MAR"
+    },
+    {
+      "matchNumber": 31,
+      "matchId": 729561,
+      "startDate": "2026-06-20T00:30:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "BRA",
+      "awayCode": "HTI"
+    },
+    {
+      "matchNumber": 32,
+      "matchId": 729654,
+      "startDate": "2026-06-20T03:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "TUR",
+      "awayCode": "PAR"
+    },
+    {
+      "matchNumber": 33,
+      "matchId": 729653,
+      "startDate": "2026-06-20T17:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "NED",
+      "awayCode": "SWE"
+    },
+    {
+      "matchNumber": 34,
+      "matchId": 729591,
+      "startDate": "2026-06-20T20:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "GER",
+      "awayCode": "CIV"
+    },
+    {
+      "matchNumber": 35,
+      "matchId": 729603,
+      "startDate": "2026-06-21T00:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "ECU",
+      "awayCode": "CUW"
+    },
+    {
+      "matchNumber": 36,
+      "matchId": 729567,
+      "startDate": "2026-06-21T04:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "TUN",
+      "awayCode": "JPN"
+    },
+    {
+      "matchNumber": 37,
+      "matchId": 729578,
+      "startDate": "2026-06-21T16:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "ESP",
+      "awayCode": "KSA"
+    },
+    {
+      "matchNumber": 38,
+      "matchId": 729575,
+      "startDate": "2026-06-21T19:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "BEL",
+      "awayCode": "IRN"
+    },
+    {
+      "matchNumber": 39,
+      "matchId": 729577,
+      "startDate": "2026-06-21T22:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "URU",
+      "awayCode": "CPV"
+    },
+    {
+      "matchNumber": 40,
+      "matchId": 729580,
+      "startDate": "2026-06-22T01:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "NZL",
+      "awayCode": "EGY"
+    },
+    {
+      "matchNumber": 41,
+      "matchId": 729587,
+      "startDate": "2026-06-22T17:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "ARG",
+      "awayCode": "AUT"
+    },
+    {
+      "matchNumber": 42,
+      "matchId": 729662,
+      "startDate": "2026-06-22T21:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "FRA",
+      "awayCode": "IRQ"
+    },
+    {
+      "matchNumber": 43,
+      "matchId": 729595,
+      "startDate": "2026-06-23T00:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "NOR",
+      "awayCode": "SEN"
+    },
+    {
+      "matchNumber": 44,
+      "matchId": 729597,
+      "startDate": "2026-06-23T03:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "JOR",
+      "awayCode": "DZA"
+    },
+    {
+      "matchNumber": 45,
+      "matchId": 729604,
+      "startDate": "2026-06-23T17:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "POR",
+      "awayCode": "UZB"
+    },
+    {
+      "matchNumber": 46,
+      "matchId": 729593,
+      "startDate": "2026-06-23T20:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "ENG",
+      "awayCode": "GHA"
+    },
+    {
+      "matchNumber": 47,
+      "matchId": 729608,
+      "startDate": "2026-06-23T23:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "PAN",
+      "awayCode": "CRO"
+    },
+    {
+      "matchNumber": 48,
+      "matchId": 729657,
+      "startDate": "2026-06-24T02:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "COL",
+      "awayCode": "COD"
+    },
+    {
+      "matchNumber": 49,
+      "matchId": 729571,
+      "startDate": "2026-06-24T19:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "SUI",
+      "awayCode": "CAN"
+    },
+    {
+      "matchNumber": 50,
+      "matchId": 729646,
+      "startDate": "2026-06-24T19:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "BIH",
+      "awayCode": "QAT"
+    },
+    {
+      "matchNumber": 51,
+      "matchId": 729564,
+      "startDate": "2026-06-24T22:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "MAR",
+      "awayCode": "HTI"
+    },
+    {
+      "matchNumber": 52,
+      "matchId": 729573,
+      "startDate": "2026-06-24T22:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "SCO",
+      "awayCode": "BRA"
+    },
+    {
+      "matchNumber": 53,
+      "matchId": 729557,
+      "startDate": "2026-06-25T01:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "RSA",
+      "awayCode": "KOR"
+    },
+    {
+      "matchNumber": 54,
+      "matchId": 729648,
+      "startDate": "2026-06-25T01:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "CZE",
+      "awayCode": "MEX"
+    },
+    {
+      "matchNumber": 55,
+      "matchId": 729602,
+      "startDate": "2026-06-25T20:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "CUW",
+      "awayCode": "CIV"
+    },
+    {
+      "matchNumber": 56,
+      "matchId": 729605,
+      "startDate": "2026-06-25T20:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "ECU",
+      "awayCode": "GER"
+    },
+    {
+      "matchNumber": 57,
+      "matchId": 729582,
+      "startDate": "2026-06-25T23:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "TUN",
+      "awayCode": "NED"
+    },
+    {
+      "matchNumber": 58,
+      "matchId": 729652,
+      "startDate": "2026-06-25T23:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "JPN",
+      "awayCode": "SWE"
+    },
+    {
+      "matchNumber": 59,
+      "matchId": 729572,
+      "startDate": "2026-06-26T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "PAR",
+      "awayCode": "AUS"
+    },
+    {
+      "matchNumber": 60,
+      "matchId": 729647,
+      "startDate": "2026-06-26T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "TUR",
+      "awayCode": "USA"
+    },
+    {
+      "matchNumber": 61,
+      "matchId": 729590,
+      "startDate": "2026-06-26T19:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "NOR",
+      "awayCode": "FRA"
+    },
+    {
+      "matchNumber": 62,
+      "matchId": 729661,
+      "startDate": "2026-06-26T19:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "SEN",
+      "awayCode": "IRQ"
+    },
+    {
+      "matchNumber": 63,
+      "matchId": 729576,
+      "startDate": "2026-06-27T00:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "URU",
+      "awayCode": "ESP"
+    },
+    {
+      "matchNumber": 64,
+      "matchId": 729584,
+      "startDate": "2026-06-27T00:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "CPV",
+      "awayCode": "KSA"
+    },
+    {
+      "matchNumber": 65,
+      "matchId": 729569,
+      "startDate": "2026-06-27T03:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "NZL",
+      "awayCode": "BEL"
+    },
+    {
+      "matchNumber": 66,
+      "matchId": 729581,
+      "startDate": "2026-06-27T03:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "EGY",
+      "awayCode": "IRN"
+    },
+    {
+      "matchNumber": 67,
+      "matchId": 729601,
+      "startDate": "2026-06-27T21:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "PAN",
+      "awayCode": "ENG"
+    },
+    {
+      "matchNumber": 68,
+      "matchId": 729607,
+      "startDate": "2026-06-27T21:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "CRO",
+      "awayCode": "GHA"
+    },
+    {
+      "matchNumber": 69,
+      "matchId": 729596,
+      "startDate": "2026-06-27T23:30:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "COL",
+      "awayCode": "POR"
+    },
+    {
+      "matchNumber": 70,
+      "matchId": 729660,
+      "startDate": "2026-06-27T23:30:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "COD",
+      "awayCode": "UZB"
+    },
+    {
+      "matchNumber": 71,
+      "matchId": 729594,
+      "startDate": "2026-06-28T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "DZA",
+      "awayCode": "AUT"
+    },
+    {
+      "matchNumber": 72,
+      "matchId": 729610,
+      "startDate": "2026-06-28T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "JOR",
+      "awayCode": "ARG"
+    },
+    {
+      "matchNumber": 73,
+      "matchId": 674655,
+      "startDate": "2026-06-28T19:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "RSA",
+      "awayCode": "CAN"
+    },
+    {
+      "matchNumber": 74,
+      "matchId": 674656,
+      "startDate": "2026-06-29T17:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "BRA",
+      "awayCode": "JPN"
+    },
+    {
+      "matchNumber": 75,
+      "matchId": 675245,
+      "startDate": "2026-06-29T20:30:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "GER",
+      "awayCode": "PAR"
+    },
+    {
+      "matchNumber": 76,
+      "matchId": 674654,
+      "startDate": "2026-06-30T01:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "NED",
+      "awayCode": "MAR"
+    },
+    {
+      "matchNumber": 77,
+      "matchId": 675225,
+      "startDate": "2026-06-30T17:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "CIV",
+      "awayCode": "NOR"
+    },
+    {
+      "matchNumber": 78,
+      "matchId": 675227,
+      "startDate": "2026-06-30T21:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "FRA",
+      "awayCode": "SWE"
+    },
+    {
+      "matchNumber": 79,
+      "matchId": 675240,
+      "startDate": "2026-07-01T02:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "MEX",
+      "awayCode": "ECU"
+    },
+    {
+      "matchNumber": 80,
+      "matchId": 675242,
+      "startDate": "2026-07-01T16:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "ENG",
+      "awayCode": "COD"
+    },
+    {
+      "matchNumber": 81,
+      "matchId": 675248,
+      "startDate": "2026-07-01T20:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "BEL",
+      "awayCode": "SEN"
+    },
+    {
+      "matchNumber": 82,
+      "matchId": 675229,
+      "startDate": "2026-07-02T00:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "USA",
+      "awayCode": "BIH"
+    },
+    {
+      "matchNumber": 83,
+      "matchId": 675230,
+      "startDate": "2026-07-02T19:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "ESP",
+      "awayCode": "AUT"
+    },
+    {
+      "matchNumber": 84,
+      "matchId": 675244,
+      "startDate": "2026-07-02T23:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "POR",
+      "awayCode": "CRO"
+    },
+    {
+      "matchNumber": 85,
+      "matchId": 675228,
+      "startDate": "2026-07-03T03:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "SUI",
+      "awayCode": "DZA"
+    },
+    {
+      "matchNumber": 86,
+      "matchId": 674653,
+      "startDate": "2026-07-03T18:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "AUS",
+      "awayCode": "EGY"
+    },
+    {
+      "matchNumber": 87,
+      "matchId": 675222,
+      "startDate": "2026-07-03T22:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "ARG",
+      "awayCode": "CPV"
+    },
+    {
+      "matchNumber": 88,
+      "matchId": 675243,
+      "startDate": "2026-07-04T01:30:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "COL",
+      "awayCode": "GHA"
+    },
+    {
+      "matchNumber": 89,
+      "matchId": 675231,
+      "startDate": "2026-07-04T17:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "CAN",
+      "awayCode": "MAR"
+    },
+    {
+      "matchNumber": 90,
+      "matchId": 675232,
+      "startDate": "2026-07-04T21:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "PAR",
+      "awayCode": "FRA"
+    },
+    {
+      "matchNumber": 91,
+      "matchId": 675247,
+      "startDate": "2026-07-05T20:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "BRA",
+      "awayCode": "NOR"
+    },
+    {
+      "matchNumber": 92,
+      "matchId": 675246,
+      "startDate": "2026-07-06T01:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "MEX",
+      "awayCode": "ENG"
+    },
+    {
+      "matchNumber": 93,
+      "matchId": 675226,
+      "startDate": "2026-07-06T19:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "POR",
+      "awayCode": "ESP"
+    },
+    {
+      "matchNumber": 94,
+      "matchId": 675224,
+      "startDate": "2026-07-07T00:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "USA",
+      "awayCode": "BEL"
+    },
+    {
+      "matchNumber": 95,
+      "matchId": 675233,
+      "startDate": "2026-07-07T16:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "ARG",
+      "awayCode": "EGY"
+    },
+    {
+      "matchNumber": 96,
+      "matchId": 675241,
+      "startDate": "2026-07-07T20:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "SUI",
+      "awayCode": "COL"
+    },
+    {
+      "matchNumber": 97,
+      "matchId": 675223,
+      "startDate": "2026-07-09T20:00:00Z",
+      "label": "Kvartfinale",
+      "homeCode": "FRA",
+      "awayCode": "MAR"
+    },
+    {
+      "matchNumber": 98,
+      "matchId": 675234,
+      "startDate": "2026-07-10T19:00:00Z",
+      "label": "Kvartfinale",
+      "homeCode": "ESP",
+      "awayCode": "BEL"
+    },
+    {
+      "matchNumber": 99,
+      "matchId": 675237,
+      "startDate": "2026-07-11T21:00:00Z",
+      "label": "Kvartfinale",
+      "homeCode": "NOR",
+      "awayCode": "ENG"
+    },
+    {
+      "matchNumber": 100,
+      "matchId": 675249,
+      "startDate": "2026-07-12T01:00:00Z",
+      "label": "Kvartfinale",
+      "homeCode": "ARG",
+      "awayCode": "SUI"
+    },
+    {
+      "matchNumber": 101,
+      "matchId": 675236,
+      "startDate": "2026-07-14T19:00:00Z",
+      "label": "Semifinale",
+      "homeCode": "FRA",
+      "awayCode": "ESP"
+    },
+    {
+      "matchNumber": 102,
+      "matchId": 675238,
+      "startDate": "2026-07-15T19:00:00Z",
+      "label": "Semifinale",
+      "homeCode": "ENG",
+      "awayCode": "ARG"
+    },
+    {
+      "matchNumber": 103,
+      "matchId": 675239,
+      "startDate": "2026-07-18T21:00:00Z",
+      "label": "Bronsefinale",
+      "homeCode": "FRA",
+      "awayCode": "ENG"
+    },
+    {
+      "matchNumber": 104,
+      "matchId": 675235,
+      "startDate": "2026-07-19T19:00:00Z",
+      "label": "Finale",
+      "homeCode": "ESP",
+      "awayCode": "ARG"
+    }
+  ],
+  "standings": [
+    {
+      "userId": 266932,
+      "matchNumber": 1,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 1,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 1,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 1,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 5
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 6
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 1,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 2,
+      "cumulativePoints": 6,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 2,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 2,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 2,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 2,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 2,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 2,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 3,
+      "cumulativePoints": 6,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 3,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 3,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 3,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 3,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 3,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 3,
+      "cumulativePoints": 3,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 3,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 3,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 3,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 3,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 3,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 4,
+      "cumulativePoints": 8,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 4,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 4,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 4,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 4,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 4,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 4,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 4,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 4,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 4,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 4,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 4,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 5,
+      "cumulativePoints": 8,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 5,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 5,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 5,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 5,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 5,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 5,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 5,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 5,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 5,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 5,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 5,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 6,
+      "cumulativePoints": 8,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 6,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 6,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 6,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 6,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 6,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 6,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 6,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 6,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 6,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 6,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 6,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 7,
+      "cumulativePoints": 11,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 7,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 7,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 7,
+      "cumulativePoints": 8,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 7,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 7,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 7,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 7,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 7,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 7,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 7,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 7,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 8,
+      "cumulativePoints": 11,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 8,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 8,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 8,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 8,
+      "cumulativePoints": 8,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 8,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 6
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 8,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 8,
+      "cumulativePoints": 7,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 8,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 8,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 8,
+      "cumulativePoints": 4,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 8,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 9,
+      "cumulativePoints": 13,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 9,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 2
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 9,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 9,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 9,
+      "cumulativePoints": 10,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 9,
+      "cumulativePoints": 10,
+      "fulltreffer": 0,
+      "rank": 6
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 9,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 9,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 9,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 9,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 9,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 9,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 10,
+      "cumulativePoints": 13,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 10,
+      "cumulativePoints": 12,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 10,
+      "cumulativePoints": 12,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 10,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 10,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 10,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 10,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 10,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 10,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 10,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 10,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 10,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 11,
+      "cumulativePoints": 13,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 11,
+      "cumulativePoints": 12,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 11,
+      "cumulativePoints": 12,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 11,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 11,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 11,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 11,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 11,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 11,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 11,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 11,
+      "cumulativePoints": 6,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 11,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 12,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 12,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 12,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 12,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 12,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 12,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 12,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 12,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 12,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 12,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 12,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 12,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 13,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 13,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 13,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 13,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 13,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 13,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 13,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 13,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 13,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 13,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 13,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 13,
+      "cumulativePoints": 2,
+      "fulltreffer": 0,
+      "rank": 12
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 14,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 14,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 14,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 14,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 14,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 14,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 14,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 14,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 14,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 14,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 14,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 14,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 15,
+      "cumulativePoints": 16,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 15,
+      "cumulativePoints": 16,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 15,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 15,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 15,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 15,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 15,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 15,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 15,
+      "cumulativePoints": 11,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 15,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 15,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 15,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 16,
+      "cumulativePoints": 16,
+      "fulltreffer": 2,
+      "rank": 1
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 16,
+      "cumulativePoints": 16,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 16,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 16,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 16,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 16,
+      "cumulativePoints": 14,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 16,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 16,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 16,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 16,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 16,
+      "cumulativePoints": 8,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 16,
+      "cumulativePoints": 5,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 17,
+      "cumulativePoints": 20,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 17,
+      "cumulativePoints": 20,
+      "fulltreffer": 2,
+      "rank": 2
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 17,
+      "cumulativePoints": 20,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 17,
+      "cumulativePoints": 19,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 17,
+      "cumulativePoints": 18,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 17,
+      "cumulativePoints": 18,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 17,
+      "cumulativePoints": 17,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 17,
+      "cumulativePoints": 16,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 17,
+      "cumulativePoints": 15,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 17,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 17,
+      "cumulativePoints": 12,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 17,
+      "cumulativePoints": 9,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 18,
+      "cumulativePoints": 26,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 18,
+      "cumulativePoints": 24,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 18,
+      "cumulativePoints": 24,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 18,
+      "cumulativePoints": 23,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 18,
+      "cumulativePoints": 22,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 18,
+      "cumulativePoints": 22,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 18,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 18,
+      "cumulativePoints": 20,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 18,
+      "cumulativePoints": 19,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 18,
+      "cumulativePoints": 16,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 18,
+      "cumulativePoints": 16,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 18,
+      "cumulativePoints": 13,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 19,
+      "cumulativePoints": 28,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 19,
+      "cumulativePoints": 26,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 19,
+      "cumulativePoints": 26,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 19,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 19,
+      "cumulativePoints": 24,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 19,
+      "cumulativePoints": 24,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 19,
+      "cumulativePoints": 24,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 19,
+      "cumulativePoints": 22,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 19,
+      "cumulativePoints": 21,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 19,
+      "cumulativePoints": 19,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 19,
+      "cumulativePoints": 18,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 19,
+      "cumulativePoints": 15,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 20,
+      "cumulativePoints": 30,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 20,
+      "cumulativePoints": 28,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 20,
+      "cumulativePoints": 28,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 20,
+      "cumulativePoints": 28,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 20,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 20,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 20,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 20,
+      "cumulativePoints": 24,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 20,
+      "cumulativePoints": 23,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 20,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 20,
+      "cumulativePoints": 20,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 20,
+      "cumulativePoints": 15,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 21,
+      "cumulativePoints": 30,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 21,
+      "cumulativePoints": 28,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 21,
+      "cumulativePoints": 28,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 21,
+      "cumulativePoints": 28,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 21,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 21,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 21,
+      "cumulativePoints": 26,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 21,
+      "cumulativePoints": 24,
+      "fulltreffer": 0,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 21,
+      "cumulativePoints": 23,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 21,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 21,
+      "cumulativePoints": 20,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 21,
+      "cumulativePoints": 15,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 22,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 22,
+      "cumulativePoints": 32,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 22,
+      "cumulativePoints": 32,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 22,
+      "cumulativePoints": 32,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 22,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 22,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 22,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 22,
+      "cumulativePoints": 25,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 22,
+      "cumulativePoints": 24,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 22,
+      "cumulativePoints": 24,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 22,
+      "cumulativePoints": 23,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 22,
+      "cumulativePoints": 15,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 23,
+      "cumulativePoints": 35,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 23,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 23,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 23,
+      "cumulativePoints": 32,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 23,
+      "cumulativePoints": 32,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 23,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 23,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 23,
+      "cumulativePoints": 28,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 23,
+      "cumulativePoints": 26,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 23,
+      "cumulativePoints": 25,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 23,
+      "cumulativePoints": 24,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 23,
+      "cumulativePoints": 15,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 24,
+      "cumulativePoints": 37,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 24,
+      "cumulativePoints": 37,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 24,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 24,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 24,
+      "cumulativePoints": 34,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 24,
+      "cumulativePoints": 33,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 24,
+      "cumulativePoints": 32,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 24,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 24,
+      "cumulativePoints": 28,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 24,
+      "cumulativePoints": 27,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 24,
+      "cumulativePoints": 26,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 24,
+      "cumulativePoints": 17,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 25,
+      "cumulativePoints": 37,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 25,
+      "cumulativePoints": 37,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 25,
+      "cumulativePoints": 36,
+      "fulltreffer": 4,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 25,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 25,
+      "cumulativePoints": 34,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 25,
+      "cumulativePoints": 34,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 25,
+      "cumulativePoints": 32,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 25,
+      "cumulativePoints": 30,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 25,
+      "cumulativePoints": 28,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 25,
+      "cumulativePoints": 27,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 25,
+      "cumulativePoints": 26,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 25,
+      "cumulativePoints": 17,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 26,
+      "cumulativePoints": 39,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 26,
+      "cumulativePoints": 38,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 26,
+      "cumulativePoints": 37,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 26,
+      "cumulativePoints": 36,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 26,
+      "cumulativePoints": 36,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 26,
+      "cumulativePoints": 36,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 26,
+      "cumulativePoints": 34,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 26,
+      "cumulativePoints": 32,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 26,
+      "cumulativePoints": 30,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 26,
+      "cumulativePoints": 29,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 26,
+      "cumulativePoints": 28,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 26,
+      "cumulativePoints": 19,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 27,
+      "cumulativePoints": 41,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 27,
+      "cumulativePoints": 40,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 27,
+      "cumulativePoints": 39,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 27,
+      "cumulativePoints": 38,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 27,
+      "cumulativePoints": 38,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 27,
+      "cumulativePoints": 38,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 27,
+      "cumulativePoints": 36,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 27,
+      "cumulativePoints": 34,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 27,
+      "cumulativePoints": 32,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 27,
+      "cumulativePoints": 31,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 27,
+      "cumulativePoints": 30,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 27,
+      "cumulativePoints": 19,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 28,
+      "cumulativePoints": 42,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 28,
+      "cumulativePoints": 41,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 28,
+      "cumulativePoints": 41,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 28,
+      "cumulativePoints": 40,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 28,
+      "cumulativePoints": 38,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 28,
+      "cumulativePoints": 38,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 28,
+      "cumulativePoints": 38,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 28,
+      "cumulativePoints": 34,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 28,
+      "cumulativePoints": 34,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 28,
+      "cumulativePoints": 32,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 28,
+      "cumulativePoints": 31,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 28,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 29,
+      "cumulativePoints": 44,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 29,
+      "cumulativePoints": 43,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 29,
+      "cumulativePoints": 43,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 29,
+      "cumulativePoints": 42,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 29,
+      "cumulativePoints": 40,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 29,
+      "cumulativePoints": 40,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 29,
+      "cumulativePoints": 40,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 29,
+      "cumulativePoints": 36,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 29,
+      "cumulativePoints": 34,
+      "fulltreffer": 0,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 29,
+      "cumulativePoints": 34,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 29,
+      "cumulativePoints": 33,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 29,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 30,
+      "cumulativePoints": 45,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 30,
+      "cumulativePoints": 44,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 30,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 30,
+      "cumulativePoints": 43,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 30,
+      "cumulativePoints": 42,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 30,
+      "cumulativePoints": 42,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 30,
+      "cumulativePoints": 40,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 30,
+      "cumulativePoints": 38,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 30,
+      "cumulativePoints": 35,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 30,
+      "cumulativePoints": 34,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 30,
+      "cumulativePoints": 34,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 30,
+      "cumulativePoints": 21,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 31,
+      "cumulativePoints": 47,
+      "fulltreffer": 5,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 31,
+      "cumulativePoints": 47,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 31,
+      "cumulativePoints": 46,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 31,
+      "cumulativePoints": 45,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 31,
+      "cumulativePoints": 44,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 31,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 31,
+      "cumulativePoints": 42,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 31,
+      "cumulativePoints": 40,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 31,
+      "cumulativePoints": 37,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 31,
+      "cumulativePoints": 37,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 31,
+      "cumulativePoints": 36,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 31,
+      "cumulativePoints": 23,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 32,
+      "cumulativePoints": 49,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 32,
+      "cumulativePoints": 47,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 32,
+      "cumulativePoints": 47,
+      "fulltreffer": 4,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 32,
+      "cumulativePoints": 45,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 32,
+      "cumulativePoints": 44,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 32,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 32,
+      "cumulativePoints": 42,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 32,
+      "cumulativePoints": 40,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 32,
+      "cumulativePoints": 37,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 32,
+      "cumulativePoints": 37,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 32,
+      "cumulativePoints": 36,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 32,
+      "cumulativePoints": 23,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 33,
+      "cumulativePoints": 53,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 33,
+      "cumulativePoints": 49,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 33,
+      "cumulativePoints": 48,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 33,
+      "cumulativePoints": 48,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 33,
+      "cumulativePoints": 47,
+      "fulltreffer": 5,
+      "rank": 5
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 33,
+      "cumulativePoints": 47,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 33,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 33,
+      "cumulativePoints": 42,
+      "fulltreffer": 3,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 33,
+      "cumulativePoints": 41,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 33,
+      "cumulativePoints": 41,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 33,
+      "cumulativePoints": 40,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 33,
+      "cumulativePoints": 23,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 34,
+      "cumulativePoints": 55,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 34,
+      "cumulativePoints": 51,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 34,
+      "cumulativePoints": 50,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 34,
+      "cumulativePoints": 50,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 34,
+      "cumulativePoints": 49,
+      "fulltreffer": 5,
+      "rank": 5
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 34,
+      "cumulativePoints": 49,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 34,
+      "cumulativePoints": 44,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 34,
+      "cumulativePoints": 44,
+      "fulltreffer": 3,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 34,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 34,
+      "cumulativePoints": 43,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 34,
+      "cumulativePoints": 42,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 34,
+      "cumulativePoints": 25,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 35,
+      "cumulativePoints": 55,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 35,
+      "cumulativePoints": 51,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 35,
+      "cumulativePoints": 51,
+      "fulltreffer": 3,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 35,
+      "cumulativePoints": 50,
+      "fulltreffer": 3,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 35,
+      "cumulativePoints": 50,
+      "fulltreffer": 2,
+      "rank": 5
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 35,
+      "cumulativePoints": 49,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 35,
+      "cumulativePoints": 44,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 35,
+      "cumulativePoints": 44,
+      "fulltreffer": 3,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 35,
+      "cumulativePoints": 44,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 35,
+      "cumulativePoints": 43,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 35,
+      "cumulativePoints": 42,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 35,
+      "cumulativePoints": 25,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 36,
+      "cumulativePoints": 57,
+      "fulltreffer": 3,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 36,
+      "cumulativePoints": 53,
+      "fulltreffer": 3,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 36,
+      "cumulativePoints": 52,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 36,
+      "cumulativePoints": 51,
+      "fulltreffer": 5,
+      "rank": 4
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 36,
+      "cumulativePoints": 51,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 36,
+      "cumulativePoints": 50,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 36,
+      "cumulativePoints": 46,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 36,
+      "cumulativePoints": 46,
+      "fulltreffer": 3,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 36,
+      "cumulativePoints": 46,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 36,
+      "cumulativePoints": 45,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 36,
+      "cumulativePoints": 44,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 36,
+      "cumulativePoints": 25,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 37,
+      "cumulativePoints": 60,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 37,
+      "cumulativePoints": 56,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 37,
+      "cumulativePoints": 54,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 37,
+      "cumulativePoints": 53,
+      "fulltreffer": 5,
+      "rank": 4
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 37,
+      "cumulativePoints": 53,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 37,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 37,
+      "cumulativePoints": 48,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 37,
+      "cumulativePoints": 48,
+      "fulltreffer": 3,
+      "rank": 8
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 37,
+      "cumulativePoints": 48,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 37,
+      "cumulativePoints": 47,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 37,
+      "cumulativePoints": 46,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 37,
+      "cumulativePoints": 27,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 38,
+      "cumulativePoints": 60,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 38,
+      "cumulativePoints": 56,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 38,
+      "cumulativePoints": 54,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 38,
+      "cumulativePoints": 53,
+      "fulltreffer": 5,
+      "rank": 4
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 38,
+      "cumulativePoints": 53,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 38,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 38,
+      "cumulativePoints": 50,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 38,
+      "cumulativePoints": 50,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 38,
+      "cumulativePoints": 48,
+      "fulltreffer": 4,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 38,
+      "cumulativePoints": 47,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 38,
+      "cumulativePoints": 46,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 38,
+      "cumulativePoints": 27,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 39,
+      "cumulativePoints": 60,
+      "fulltreffer": 4,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 39,
+      "cumulativePoints": 56,
+      "fulltreffer": 4,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 39,
+      "cumulativePoints": 54,
+      "fulltreffer": 2,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 39,
+      "cumulativePoints": 53,
+      "fulltreffer": 5,
+      "rank": 4
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 39,
+      "cumulativePoints": 53,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 39,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 39,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 39,
+      "cumulativePoints": 50,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 39,
+      "cumulativePoints": 48,
+      "fulltreffer": 4,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 39,
+      "cumulativePoints": 47,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 39,
+      "cumulativePoints": 46,
+      "fulltreffer": 0,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 39,
+      "cumulativePoints": 27,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 40,
+      "cumulativePoints": 63,
+      "fulltreffer": 5,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 40,
+      "cumulativePoints": 56,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 40,
+      "cumulativePoints": 56,
+      "fulltreffer": 4,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 40,
+      "cumulativePoints": 56,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 40,
+      "cumulativePoints": 55,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 40,
+      "cumulativePoints": 53,
+      "fulltreffer": 5,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 40,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 40,
+      "cumulativePoints": 52,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 40,
+      "cumulativePoints": 50,
+      "fulltreffer": 4,
+      "rank": 9
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 40,
+      "cumulativePoints": 48,
+      "fulltreffer": 0,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 40,
+      "cumulativePoints": 47,
+      "fulltreffer": 1,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 40,
+      "cumulativePoints": 27,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 41,
+      "cumulativePoints": 69,
+      "fulltreffer": 6,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 41,
+      "cumulativePoints": 62,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 41,
+      "cumulativePoints": 60,
+      "fulltreffer": 5,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 41,
+      "cumulativePoints": 60,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 41,
+      "cumulativePoints": 59,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 41,
+      "cumulativePoints": 57,
+      "fulltreffer": 5,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 41,
+      "cumulativePoints": 54,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 41,
+      "cumulativePoints": 54,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 41,
+      "cumulativePoints": 52,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 41,
+      "cumulativePoints": 52,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 41,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 41,
+      "cumulativePoints": 31,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 42,
+      "cumulativePoints": 71,
+      "fulltreffer": 6,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 42,
+      "cumulativePoints": 64,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 42,
+      "cumulativePoints": 62,
+      "fulltreffer": 5,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 42,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 42,
+      "cumulativePoints": 61,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 42,
+      "cumulativePoints": 60,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 42,
+      "cumulativePoints": 56,
+      "fulltreffer": 1,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 42,
+      "cumulativePoints": 54,
+      "fulltreffer": 4,
+      "rank": 8
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 42,
+      "cumulativePoints": 54,
+      "fulltreffer": 3,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 42,
+      "cumulativePoints": 54,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 42,
+      "cumulativePoints": 53,
+      "fulltreffer": 1,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 42,
+      "cumulativePoints": 33,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 43,
+      "cumulativePoints": 77,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 43,
+      "cumulativePoints": 66,
+      "fulltreffer": 5,
+      "rank": 2
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 43,
+      "cumulativePoints": 65,
+      "fulltreffer": 4,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 43,
+      "cumulativePoints": 64,
+      "fulltreffer": 6,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 43,
+      "cumulativePoints": 64,
+      "fulltreffer": 5,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 43,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 43,
+      "cumulativePoints": 60,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 43,
+      "cumulativePoints": 60,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 43,
+      "cumulativePoints": 57,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 43,
+      "cumulativePoints": 54,
+      "fulltreffer": 4,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 43,
+      "cumulativePoints": 54,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 43,
+      "cumulativePoints": 33,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 44,
+      "cumulativePoints": 79,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 44,
+      "cumulativePoints": 69,
+      "fulltreffer": 6,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 44,
+      "cumulativePoints": 67,
+      "fulltreffer": 6,
+      "rank": 3
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 44,
+      "cumulativePoints": 65,
+      "fulltreffer": 4,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 44,
+      "cumulativePoints": 65,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 44,
+      "cumulativePoints": 64,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 44,
+      "cumulativePoints": 63,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 44,
+      "cumulativePoints": 62,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 44,
+      "cumulativePoints": 59,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 44,
+      "cumulativePoints": 57,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 44,
+      "cumulativePoints": 56,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 44,
+      "cumulativePoints": 35,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 45,
+      "cumulativePoints": 81,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 45,
+      "cumulativePoints": 71,
+      "fulltreffer": 6,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 45,
+      "cumulativePoints": 69,
+      "fulltreffer": 6,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 45,
+      "cumulativePoints": 67,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 45,
+      "cumulativePoints": 67,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 45,
+      "cumulativePoints": 65,
+      "fulltreffer": 5,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 45,
+      "cumulativePoints": 65,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 45,
+      "cumulativePoints": 64,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 45,
+      "cumulativePoints": 61,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 45,
+      "cumulativePoints": 59,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 45,
+      "cumulativePoints": 58,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 45,
+      "cumulativePoints": 35,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 46,
+      "cumulativePoints": 81,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 46,
+      "cumulativePoints": 71,
+      "fulltreffer": 6,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 46,
+      "cumulativePoints": 69,
+      "fulltreffer": 6,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 46,
+      "cumulativePoints": 67,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 46,
+      "cumulativePoints": 67,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 46,
+      "cumulativePoints": 65,
+      "fulltreffer": 5,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 46,
+      "cumulativePoints": 65,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 46,
+      "cumulativePoints": 64,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 46,
+      "cumulativePoints": 61,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 46,
+      "cumulativePoints": 59,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 46,
+      "cumulativePoints": 58,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 46,
+      "cumulativePoints": 35,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 47,
+      "cumulativePoints": 83,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 47,
+      "cumulativePoints": 73,
+      "fulltreffer": 6,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 47,
+      "cumulativePoints": 72,
+      "fulltreffer": 7,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 47,
+      "cumulativePoints": 69,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 47,
+      "cumulativePoints": 69,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 47,
+      "cumulativePoints": 68,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 47,
+      "cumulativePoints": 68,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 47,
+      "cumulativePoints": 66,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 47,
+      "cumulativePoints": 63,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 47,
+      "cumulativePoints": 61,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 47,
+      "cumulativePoints": 60,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 47,
+      "cumulativePoints": 37,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 48,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 48,
+      "cumulativePoints": 75,
+      "fulltreffer": 6,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 48,
+      "cumulativePoints": 74,
+      "fulltreffer": 7,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 48,
+      "cumulativePoints": 71,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 48,
+      "cumulativePoints": 71,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 48,
+      "cumulativePoints": 70,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 48,
+      "cumulativePoints": 70,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 48,
+      "cumulativePoints": 68,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 48,
+      "cumulativePoints": 64,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 48,
+      "cumulativePoints": 63,
+      "fulltreffer": 1,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 48,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 48,
+      "cumulativePoints": 37,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 49,
+      "cumulativePoints": 87,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 49,
+      "cumulativePoints": 78,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 49,
+      "cumulativePoints": 77,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 49,
+      "cumulativePoints": 73,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 49,
+      "cumulativePoints": 73,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 49,
+      "cumulativePoints": 71,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 49,
+      "cumulativePoints": 70,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 49,
+      "cumulativePoints": 68,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 49,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 49,
+      "cumulativePoints": 64,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 49,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 49,
+      "cumulativePoints": 37,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 50,
+      "cumulativePoints": 89,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 50,
+      "cumulativePoints": 80,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 50,
+      "cumulativePoints": 79,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 50,
+      "cumulativePoints": 75,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 50,
+      "cumulativePoints": 73,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 50,
+      "cumulativePoints": 71,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 50,
+      "cumulativePoints": 70,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 50,
+      "cumulativePoints": 70,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 50,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 50,
+      "cumulativePoints": 66,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 50,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 50,
+      "cumulativePoints": 39,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 51,
+      "cumulativePoints": 91,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 51,
+      "cumulativePoints": 82,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 51,
+      "cumulativePoints": 81,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 51,
+      "cumulativePoints": 77,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 51,
+      "cumulativePoints": 75,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 51,
+      "cumulativePoints": 73,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 51,
+      "cumulativePoints": 72,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 51,
+      "cumulativePoints": 72,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 51,
+      "cumulativePoints": 70,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 51,
+      "cumulativePoints": 68,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 51,
+      "cumulativePoints": 64,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 51,
+      "cumulativePoints": 41,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 52,
+      "cumulativePoints": 93,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 52,
+      "cumulativePoints": 84,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 52,
+      "cumulativePoints": 83,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 52,
+      "cumulativePoints": 79,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 52,
+      "cumulativePoints": 77,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 52,
+      "cumulativePoints": 76,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 52,
+      "cumulativePoints": 74,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 52,
+      "cumulativePoints": 74,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 52,
+      "cumulativePoints": 72,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 52,
+      "cumulativePoints": 70,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 52,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 52,
+      "cumulativePoints": 43,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 53,
+      "cumulativePoints": 93,
+      "fulltreffer": 7,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 53,
+      "cumulativePoints": 84,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 53,
+      "cumulativePoints": 83,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 53,
+      "cumulativePoints": 79,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 53,
+      "cumulativePoints": 77,
+      "fulltreffer": 3,
+      "rank": 5
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 53,
+      "cumulativePoints": 76,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 53,
+      "cumulativePoints": 76,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 53,
+      "cumulativePoints": 74,
+      "fulltreffer": 1,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 53,
+      "cumulativePoints": 72,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 53,
+      "cumulativePoints": 70,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 53,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 53,
+      "cumulativePoints": 43,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 54,
+      "cumulativePoints": 96,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 54,
+      "cumulativePoints": 86,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 54,
+      "cumulativePoints": 83,
+      "fulltreffer": 8,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 54,
+      "cumulativePoints": 81,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 54,
+      "cumulativePoints": 78,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 54,
+      "cumulativePoints": 77,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 54,
+      "cumulativePoints": 76,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 54,
+      "cumulativePoints": 74,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 54,
+      "cumulativePoints": 74,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 54,
+      "cumulativePoints": 72,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 54,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 54,
+      "cumulativePoints": 43,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 55,
+      "cumulativePoints": 98,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 55,
+      "cumulativePoints": 88,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 55,
+      "cumulativePoints": 86,
+      "fulltreffer": 9,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 55,
+      "cumulativePoints": 83,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 55,
+      "cumulativePoints": 80,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 55,
+      "cumulativePoints": 79,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 55,
+      "cumulativePoints": 76,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 55,
+      "cumulativePoints": 76,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 55,
+      "cumulativePoints": 76,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 55,
+      "cumulativePoints": 74,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 55,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 55,
+      "cumulativePoints": 45,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 56,
+      "cumulativePoints": 98,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 56,
+      "cumulativePoints": 88,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 56,
+      "cumulativePoints": 86,
+      "fulltreffer": 9,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 56,
+      "cumulativePoints": 83,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 56,
+      "cumulativePoints": 80,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 56,
+      "cumulativePoints": 79,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 56,
+      "cumulativePoints": 76,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 56,
+      "cumulativePoints": 76,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 56,
+      "cumulativePoints": 76,
+      "fulltreffer": 1,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 56,
+      "cumulativePoints": 74,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 56,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 56,
+      "cumulativePoints": 49,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 57,
+      "cumulativePoints": 100,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 57,
+      "cumulativePoints": 90,
+      "fulltreffer": 7,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 57,
+      "cumulativePoints": 88,
+      "fulltreffer": 9,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 57,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 57,
+      "cumulativePoints": 82,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 57,
+      "cumulativePoints": 81,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 57,
+      "cumulativePoints": 79,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 57,
+      "cumulativePoints": 79,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 57,
+      "cumulativePoints": 78,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 57,
+      "cumulativePoints": 76,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 57,
+      "cumulativePoints": 70,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 57,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 58,
+      "cumulativePoints": 100,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 58,
+      "cumulativePoints": 91,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 58,
+      "cumulativePoints": 90,
+      "fulltreffer": 7,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 58,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 58,
+      "cumulativePoints": 82,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 58,
+      "cumulativePoints": 81,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 58,
+      "cumulativePoints": 79,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 58,
+      "cumulativePoints": 79,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 58,
+      "cumulativePoints": 78,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 58,
+      "cumulativePoints": 78,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 58,
+      "cumulativePoints": 70,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 58,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 59,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 59,
+      "cumulativePoints": 91,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 59,
+      "cumulativePoints": 90,
+      "fulltreffer": 7,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 59,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 59,
+      "cumulativePoints": 84,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 59,
+      "cumulativePoints": 83,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 59,
+      "cumulativePoints": 81,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 59,
+      "cumulativePoints": 80,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 59,
+      "cumulativePoints": 79,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 59,
+      "cumulativePoints": 78,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 59,
+      "cumulativePoints": 72,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 59,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 60,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 60,
+      "cumulativePoints": 91,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 60,
+      "cumulativePoints": 90,
+      "fulltreffer": 7,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 60,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 60,
+      "cumulativePoints": 84,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 60,
+      "cumulativePoints": 83,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 60,
+      "cumulativePoints": 81,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 60,
+      "cumulativePoints": 81,
+      "fulltreffer": 2,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 60,
+      "cumulativePoints": 80,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 60,
+      "cumulativePoints": 80,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 60,
+      "cumulativePoints": 72,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 60,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 61,
+      "cumulativePoints": 106,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 61,
+      "cumulativePoints": 96,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 61,
+      "cumulativePoints": 95,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 61,
+      "cumulativePoints": 89,
+      "fulltreffer": 4,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 61,
+      "cumulativePoints": 88,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 61,
+      "cumulativePoints": 85,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 61,
+      "cumulativePoints": 85,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 61,
+      "cumulativePoints": 84,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 61,
+      "cumulativePoints": 81,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 61,
+      "cumulativePoints": 80,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 61,
+      "cumulativePoints": 72,
+      "fulltreffer": 2,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 61,
+      "cumulativePoints": 51,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 62,
+      "cumulativePoints": 106,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 62,
+      "cumulativePoints": 98,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 62,
+      "cumulativePoints": 97,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 62,
+      "cumulativePoints": 91,
+      "fulltreffer": 4,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 62,
+      "cumulativePoints": 90,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 62,
+      "cumulativePoints": 87,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 62,
+      "cumulativePoints": 87,
+      "fulltreffer": 2,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 62,
+      "cumulativePoints": 86,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 62,
+      "cumulativePoints": 82,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 62,
+      "cumulativePoints": 81,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 62,
+      "cumulativePoints": 75,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 62,
+      "cumulativePoints": 53,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 63,
+      "cumulativePoints": 110,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 63,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 63,
+      "cumulativePoints": 97,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 63,
+      "cumulativePoints": 95,
+      "fulltreffer": 4,
+      "rank": 4
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 63,
+      "cumulativePoints": 94,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 63,
+      "cumulativePoints": 93,
+      "fulltreffer": 3,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 63,
+      "cumulativePoints": 91,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 63,
+      "cumulativePoints": 90,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 63,
+      "cumulativePoints": 86,
+      "fulltreffer": 2,
+      "rank": 9
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 63,
+      "cumulativePoints": 85,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 63,
+      "cumulativePoints": 75,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 63,
+      "cumulativePoints": 57,
+      "fulltreffer": 1,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 64,
+      "cumulativePoints": 110,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 64,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 64,
+      "cumulativePoints": 97,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 64,
+      "cumulativePoints": 96,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 64,
+      "cumulativePoints": 95,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 64,
+      "cumulativePoints": 93,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 64,
+      "cumulativePoints": 93,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 64,
+      "cumulativePoints": 92,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 64,
+      "cumulativePoints": 87,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 64,
+      "cumulativePoints": 86,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 64,
+      "cumulativePoints": 77,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 64,
+      "cumulativePoints": 60,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 65,
+      "cumulativePoints": 112,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 65,
+      "cumulativePoints": 104,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 65,
+      "cumulativePoints": 99,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 65,
+      "cumulativePoints": 98,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 65,
+      "cumulativePoints": 97,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 65,
+      "cumulativePoints": 95,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 65,
+      "cumulativePoints": 95,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 65,
+      "cumulativePoints": 94,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 65,
+      "cumulativePoints": 89,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 65,
+      "cumulativePoints": 86,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 65,
+      "cumulativePoints": 79,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 65,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 66,
+      "cumulativePoints": 112,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 66,
+      "cumulativePoints": 104,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 66,
+      "cumulativePoints": 99,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 66,
+      "cumulativePoints": 98,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 66,
+      "cumulativePoints": 97,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 66,
+      "cumulativePoints": 95,
+      "fulltreffer": 7,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 66,
+      "cumulativePoints": 95,
+      "fulltreffer": 3,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 66,
+      "cumulativePoints": 94,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 66,
+      "cumulativePoints": 89,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 66,
+      "cumulativePoints": 86,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 66,
+      "cumulativePoints": 79,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 66,
+      "cumulativePoints": 62,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 67,
+      "cumulativePoints": 114,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 67,
+      "cumulativePoints": 106,
+      "fulltreffer": 8,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 67,
+      "cumulativePoints": 101,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 67,
+      "cumulativePoints": 100,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 67,
+      "cumulativePoints": 99,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 67,
+      "cumulativePoints": 98,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 67,
+      "cumulativePoints": 96,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 67,
+      "cumulativePoints": 95,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 67,
+      "cumulativePoints": 91,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 67,
+      "cumulativePoints": 88,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 67,
+      "cumulativePoints": 81,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 67,
+      "cumulativePoints": 64,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 68,
+      "cumulativePoints": 116,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 68,
+      "cumulativePoints": 109,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 68,
+      "cumulativePoints": 103,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 68,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 68,
+      "cumulativePoints": 101,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 68,
+      "cumulativePoints": 100,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 68,
+      "cumulativePoints": 98,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 68,
+      "cumulativePoints": 95,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 68,
+      "cumulativePoints": 93,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 68,
+      "cumulativePoints": 90,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 68,
+      "cumulativePoints": 83,
+      "fulltreffer": 3,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 68,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 69,
+      "cumulativePoints": 116,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 69,
+      "cumulativePoints": 109,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 69,
+      "cumulativePoints": 107,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 69,
+      "cumulativePoints": 102,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 69,
+      "cumulativePoints": 101,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 69,
+      "cumulativePoints": 100,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 69,
+      "cumulativePoints": 98,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 69,
+      "cumulativePoints": 95,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 69,
+      "cumulativePoints": 93,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 69,
+      "cumulativePoints": 90,
+      "fulltreffer": 2,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 69,
+      "cumulativePoints": 89,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 69,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 70,
+      "cumulativePoints": 118,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 70,
+      "cumulativePoints": 111,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 70,
+      "cumulativePoints": 107,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 70,
+      "cumulativePoints": 104,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 70,
+      "cumulativePoints": 102,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 70,
+      "cumulativePoints": 101,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 70,
+      "cumulativePoints": 98,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 70,
+      "cumulativePoints": 97,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 70,
+      "cumulativePoints": 93,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 70,
+      "cumulativePoints": 93,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 70,
+      "cumulativePoints": 89,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 70,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 71,
+      "cumulativePoints": 118,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 71,
+      "cumulativePoints": 111,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 71,
+      "cumulativePoints": 109,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 71,
+      "cumulativePoints": 106,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 71,
+      "cumulativePoints": 102,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 71,
+      "cumulativePoints": 101,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 71,
+      "cumulativePoints": 98,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 71,
+      "cumulativePoints": 97,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 71,
+      "cumulativePoints": 93,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 71,
+      "cumulativePoints": 93,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 71,
+      "cumulativePoints": 91,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 71,
+      "cumulativePoints": 66,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 72,
+      "cumulativePoints": 120,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 72,
+      "cumulativePoints": 113,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 72,
+      "cumulativePoints": 111,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 72,
+      "cumulativePoints": 108,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 72,
+      "cumulativePoints": 104,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 72,
+      "cumulativePoints": 103,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 72,
+      "cumulativePoints": 100,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 72,
+      "cumulativePoints": 99,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 72,
+      "cumulativePoints": 95,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 72,
+      "cumulativePoints": 95,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 72,
+      "cumulativePoints": 91,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 72,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 73,
+      "cumulativePoints": 122,
+      "fulltreffer": 8,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 73,
+      "cumulativePoints": 115,
+      "fulltreffer": 9,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 73,
+      "cumulativePoints": 111,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 73,
+      "cumulativePoints": 110,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 73,
+      "cumulativePoints": 106,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 73,
+      "cumulativePoints": 103,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 73,
+      "cumulativePoints": 101,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 73,
+      "cumulativePoints": 100,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 73,
+      "cumulativePoints": 97,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 73,
+      "cumulativePoints": 97,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 73,
+      "cumulativePoints": 91,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 73,
+      "cumulativePoints": 68,
+      "fulltreffer": 2,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 74,
+      "cumulativePoints": 125,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 74,
+      "cumulativePoints": 118,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 74,
+      "cumulativePoints": 114,
+      "fulltreffer": 11,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 74,
+      "cumulativePoints": 112,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 74,
+      "cumulativePoints": 106,
+      "fulltreffer": 5,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 74,
+      "cumulativePoints": 106,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 74,
+      "cumulativePoints": 103,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 74,
+      "cumulativePoints": 102,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 74,
+      "cumulativePoints": 99,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 74,
+      "cumulativePoints": 97,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 74,
+      "cumulativePoints": 93,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 74,
+      "cumulativePoints": 71,
+      "fulltreffer": 3,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 75,
+      "cumulativePoints": 125,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 75,
+      "cumulativePoints": 118,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 75,
+      "cumulativePoints": 114,
+      "fulltreffer": 11,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 75,
+      "cumulativePoints": 112,
+      "fulltreffer": 8,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 75,
+      "cumulativePoints": 106,
+      "fulltreffer": 5,
+      "rank": 5
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 75,
+      "cumulativePoints": 106,
+      "fulltreffer": 4,
+      "rank": 6
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 75,
+      "cumulativePoints": 103,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 75,
+      "cumulativePoints": 102,
+      "fulltreffer": 6,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 75,
+      "cumulativePoints": 99,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 75,
+      "cumulativePoints": 97,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 75,
+      "cumulativePoints": 93,
+      "fulltreffer": 4,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 75,
+      "cumulativePoints": 74,
+      "fulltreffer": 4,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 76,
+      "cumulativePoints": 125,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 76,
+      "cumulativePoints": 118,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 76,
+      "cumulativePoints": 117,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 76,
+      "cumulativePoints": 115,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 76,
+      "cumulativePoints": 108,
+      "fulltreffer": 4,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 76,
+      "cumulativePoints": 106,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 76,
+      "cumulativePoints": 106,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 76,
+      "cumulativePoints": 105,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 76,
+      "cumulativePoints": 99,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 76,
+      "cumulativePoints": 97,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 76,
+      "cumulativePoints": 96,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 76,
+      "cumulativePoints": 74,
+      "fulltreffer": 4,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 77,
+      "cumulativePoints": 129,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 77,
+      "cumulativePoints": 122,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 77,
+      "cumulativePoints": 121,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 77,
+      "cumulativePoints": 121,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 77,
+      "cumulativePoints": 112,
+      "fulltreffer": 9,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 77,
+      "cumulativePoints": 112,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 77,
+      "cumulativePoints": 108,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 77,
+      "cumulativePoints": 105,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 77,
+      "cumulativePoints": 103,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 77,
+      "cumulativePoints": 101,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 77,
+      "cumulativePoints": 100,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 77,
+      "cumulativePoints": 80,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 78,
+      "cumulativePoints": 131,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 78,
+      "cumulativePoints": 124,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 78,
+      "cumulativePoints": 124,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 78,
+      "cumulativePoints": 123,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 78,
+      "cumulativePoints": 114,
+      "fulltreffer": 9,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 78,
+      "cumulativePoints": 114,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 78,
+      "cumulativePoints": 110,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 78,
+      "cumulativePoints": 107,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 78,
+      "cumulativePoints": 105,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 78,
+      "cumulativePoints": 103,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 78,
+      "cumulativePoints": 102,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 78,
+      "cumulativePoints": 80,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 79,
+      "cumulativePoints": 133,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 79,
+      "cumulativePoints": 126,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 79,
+      "cumulativePoints": 124,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 79,
+      "cumulativePoints": 123,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 79,
+      "cumulativePoints": 114,
+      "fulltreffer": 9,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 79,
+      "cumulativePoints": 114,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 79,
+      "cumulativePoints": 110,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 79,
+      "cumulativePoints": 107,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 79,
+      "cumulativePoints": 107,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 79,
+      "cumulativePoints": 105,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 79,
+      "cumulativePoints": 102,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 79,
+      "cumulativePoints": 80,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 80,
+      "cumulativePoints": 135,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 80,
+      "cumulativePoints": 128,
+      "fulltreffer": 10,
+      "rank": 2
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 80,
+      "cumulativePoints": 126,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 80,
+      "cumulativePoints": 125,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 80,
+      "cumulativePoints": 116,
+      "fulltreffer": 9,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 80,
+      "cumulativePoints": 116,
+      "fulltreffer": 6,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 80,
+      "cumulativePoints": 112,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 80,
+      "cumulativePoints": 110,
+      "fulltreffer": 8,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 80,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 80,
+      "cumulativePoints": 107,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 80,
+      "cumulativePoints": 105,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 80,
+      "cumulativePoints": 80,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 81,
+      "cumulativePoints": 135,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 81,
+      "cumulativePoints": 128,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 81,
+      "cumulativePoints": 128,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 81,
+      "cumulativePoints": 125,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 81,
+      "cumulativePoints": 119,
+      "fulltreffer": 7,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 81,
+      "cumulativePoints": 116,
+      "fulltreffer": 9,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 81,
+      "cumulativePoints": 112,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 81,
+      "cumulativePoints": 110,
+      "fulltreffer": 8,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 81,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 81,
+      "cumulativePoints": 107,
+      "fulltreffer": 3,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 81,
+      "cumulativePoints": 105,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 81,
+      "cumulativePoints": 80,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 82,
+      "cumulativePoints": 137,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 82,
+      "cumulativePoints": 130,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 82,
+      "cumulativePoints": 130,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 82,
+      "cumulativePoints": 127,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 82,
+      "cumulativePoints": 121,
+      "fulltreffer": 7,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 82,
+      "cumulativePoints": 119,
+      "fulltreffer": 10,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 82,
+      "cumulativePoints": 114,
+      "fulltreffer": 4,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 82,
+      "cumulativePoints": 113,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 82,
+      "cumulativePoints": 112,
+      "fulltreffer": 7,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 82,
+      "cumulativePoints": 110,
+      "fulltreffer": 4,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 82,
+      "cumulativePoints": 107,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 82,
+      "cumulativePoints": 82,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 83,
+      "cumulativePoints": 139,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 83,
+      "cumulativePoints": 132,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 83,
+      "cumulativePoints": 132,
+      "fulltreffer": 10,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 83,
+      "cumulativePoints": 129,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 83,
+      "cumulativePoints": 123,
+      "fulltreffer": 7,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 83,
+      "cumulativePoints": 121,
+      "fulltreffer": 10,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 83,
+      "cumulativePoints": 114,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 83,
+      "cumulativePoints": 114,
+      "fulltreffer": 4,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 83,
+      "cumulativePoints": 113,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 83,
+      "cumulativePoints": 112,
+      "fulltreffer": 4,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 83,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 83,
+      "cumulativePoints": 84,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 84,
+      "cumulativePoints": 143,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 84,
+      "cumulativePoints": 138,
+      "fulltreffer": 11,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 84,
+      "cumulativePoints": 135,
+      "fulltreffer": 11,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 84,
+      "cumulativePoints": 132,
+      "fulltreffer": 13,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 84,
+      "cumulativePoints": 129,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 84,
+      "cumulativePoints": 125,
+      "fulltreffer": 10,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 84,
+      "cumulativePoints": 120,
+      "fulltreffer": 5,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 84,
+      "cumulativePoints": 118,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 84,
+      "cumulativePoints": 117,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 84,
+      "cumulativePoints": 112,
+      "fulltreffer": 4,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 84,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 84,
+      "cumulativePoints": 88,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 85,
+      "cumulativePoints": 145,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 85,
+      "cumulativePoints": 141,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 85,
+      "cumulativePoints": 138,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 85,
+      "cumulativePoints": 134,
+      "fulltreffer": 13,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 85,
+      "cumulativePoints": 131,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 85,
+      "cumulativePoints": 127,
+      "fulltreffer": 10,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 85,
+      "cumulativePoints": 123,
+      "fulltreffer": 6,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 85,
+      "cumulativePoints": 118,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 85,
+      "cumulativePoints": 117,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 85,
+      "cumulativePoints": 115,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 85,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 85,
+      "cumulativePoints": 90,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 86,
+      "cumulativePoints": 145,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 86,
+      "cumulativePoints": 143,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 86,
+      "cumulativePoints": 138,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 86,
+      "cumulativePoints": 134,
+      "fulltreffer": 13,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 86,
+      "cumulativePoints": 131,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 86,
+      "cumulativePoints": 130,
+      "fulltreffer": 11,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 86,
+      "cumulativePoints": 126,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 86,
+      "cumulativePoints": 118,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 86,
+      "cumulativePoints": 117,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 86,
+      "cumulativePoints": 115,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 86,
+      "cumulativePoints": 109,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 86,
+      "cumulativePoints": 90,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 87,
+      "cumulativePoints": 145,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 87,
+      "cumulativePoints": 143,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 87,
+      "cumulativePoints": 138,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 87,
+      "cumulativePoints": 134,
+      "fulltreffer": 13,
+      "rank": 4
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 87,
+      "cumulativePoints": 131,
+      "fulltreffer": 8,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 87,
+      "cumulativePoints": 130,
+      "fulltreffer": 11,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 87,
+      "cumulativePoints": 126,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 87,
+      "cumulativePoints": 119,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 87,
+      "cumulativePoints": 118,
+      "fulltreffer": 7,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 87,
+      "cumulativePoints": 115,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 87,
+      "cumulativePoints": 111,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 87,
+      "cumulativePoints": 92,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 88,
+      "cumulativePoints": 147,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 88,
+      "cumulativePoints": 145,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 88,
+      "cumulativePoints": 140,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 88,
+      "cumulativePoints": 137,
+      "fulltreffer": 14,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 88,
+      "cumulativePoints": 133,
+      "fulltreffer": 12,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 88,
+      "cumulativePoints": 133,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 88,
+      "cumulativePoints": 128,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 88,
+      "cumulativePoints": 120,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 88,
+      "cumulativePoints": 119,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 88,
+      "cumulativePoints": 115,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 88,
+      "cumulativePoints": 111,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 88,
+      "cumulativePoints": 92,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 89,
+      "cumulativePoints": 149,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 89,
+      "cumulativePoints": 145,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 89,
+      "cumulativePoints": 142,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 89,
+      "cumulativePoints": 139,
+      "fulltreffer": 14,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 89,
+      "cumulativePoints": 135,
+      "fulltreffer": 12,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 89,
+      "cumulativePoints": 135,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 89,
+      "cumulativePoints": 130,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 89,
+      "cumulativePoints": 121,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 89,
+      "cumulativePoints": 120,
+      "fulltreffer": 7,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 89,
+      "cumulativePoints": 115,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 89,
+      "cumulativePoints": 113,
+      "fulltreffer": 6,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 89,
+      "cumulativePoints": 94,
+      "fulltreffer": 5,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 90,
+      "cumulativePoints": 151,
+      "fulltreffer": 9,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 90,
+      "cumulativePoints": 147,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 90,
+      "cumulativePoints": 144,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 90,
+      "cumulativePoints": 141,
+      "fulltreffer": 14,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 90,
+      "cumulativePoints": 137,
+      "fulltreffer": 12,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 90,
+      "cumulativePoints": 137,
+      "fulltreffer": 8,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 90,
+      "cumulativePoints": 132,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 90,
+      "cumulativePoints": 123,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 90,
+      "cumulativePoints": 123,
+      "fulltreffer": 8,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 90,
+      "cumulativePoints": 117,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 90,
+      "cumulativePoints": 116,
+      "fulltreffer": 7,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 90,
+      "cumulativePoints": 97,
+      "fulltreffer": 6,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 91,
+      "cumulativePoints": 157,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 91,
+      "cumulativePoints": 147,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 91,
+      "cumulativePoints": 144,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 91,
+      "cumulativePoints": 143,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 91,
+      "cumulativePoints": 141,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 91,
+      "cumulativePoints": 137,
+      "fulltreffer": 12,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 91,
+      "cumulativePoints": 132,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 91,
+      "cumulativePoints": 129,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 91,
+      "cumulativePoints": 123,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 91,
+      "cumulativePoints": 122,
+      "fulltreffer": 8,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 91,
+      "cumulativePoints": 121,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 91,
+      "cumulativePoints": 103,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 92,
+      "cumulativePoints": 157,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 92,
+      "cumulativePoints": 149,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 92,
+      "cumulativePoints": 145,
+      "fulltreffer": 9,
+      "rank": 3
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 92,
+      "cumulativePoints": 144,
+      "fulltreffer": 12,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 92,
+      "cumulativePoints": 141,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 92,
+      "cumulativePoints": 137,
+      "fulltreffer": 12,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 92,
+      "cumulativePoints": 132,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 92,
+      "cumulativePoints": 131,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 92,
+      "cumulativePoints": 125,
+      "fulltreffer": 9,
+      "rank": 9
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 92,
+      "cumulativePoints": 124,
+      "fulltreffer": 8,
+      "rank": 10
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 92,
+      "cumulativePoints": 123,
+      "fulltreffer": 5,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 92,
+      "cumulativePoints": 105,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 93,
+      "cumulativePoints": 161,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 93,
+      "cumulativePoints": 153,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 93,
+      "cumulativePoints": 148,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 93,
+      "cumulativePoints": 145,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 93,
+      "cumulativePoints": 143,
+      "fulltreffer": 13,
+      "rank": 5
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 93,
+      "cumulativePoints": 141,
+      "fulltreffer": 14,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 93,
+      "cumulativePoints": 136,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 93,
+      "cumulativePoints": 135,
+      "fulltreffer": 9,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 93,
+      "cumulativePoints": 131,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 93,
+      "cumulativePoints": 127,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 93,
+      "cumulativePoints": 124,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 93,
+      "cumulativePoints": 105,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 94,
+      "cumulativePoints": 161,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 94,
+      "cumulativePoints": 155,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 94,
+      "cumulativePoints": 148,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 94,
+      "cumulativePoints": 147,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 94,
+      "cumulativePoints": 143,
+      "fulltreffer": 13,
+      "rank": 5
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 94,
+      "cumulativePoints": 141,
+      "fulltreffer": 14,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 94,
+      "cumulativePoints": 137,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 94,
+      "cumulativePoints": 136,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 94,
+      "cumulativePoints": 131,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 94,
+      "cumulativePoints": 127,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 94,
+      "cumulativePoints": 126,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 94,
+      "cumulativePoints": 107,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 95,
+      "cumulativePoints": 161,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 95,
+      "cumulativePoints": 157,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 95,
+      "cumulativePoints": 150,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 95,
+      "cumulativePoints": 149,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 95,
+      "cumulativePoints": 143,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 95,
+      "cumulativePoints": 143,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 95,
+      "cumulativePoints": 139,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 95,
+      "cumulativePoints": 138,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 95,
+      "cumulativePoints": 133,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 95,
+      "cumulativePoints": 129,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 95,
+      "cumulativePoints": 128,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 95,
+      "cumulativePoints": 109,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 96,
+      "cumulativePoints": 161,
+      "fulltreffer": 10,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 96,
+      "cumulativePoints": 157,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 96,
+      "cumulativePoints": 150,
+      "fulltreffer": 12,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 96,
+      "cumulativePoints": 149,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 96,
+      "cumulativePoints": 145,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 96,
+      "cumulativePoints": 143,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 96,
+      "cumulativePoints": 139,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 96,
+      "cumulativePoints": 138,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 96,
+      "cumulativePoints": 135,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 96,
+      "cumulativePoints": 129,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 96,
+      "cumulativePoints": 128,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 96,
+      "cumulativePoints": 109,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 97,
+      "cumulativePoints": 164,
+      "fulltreffer": 11,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 97,
+      "cumulativePoints": 159,
+      "fulltreffer": 12,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 97,
+      "cumulativePoints": 153,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 97,
+      "cumulativePoints": 151,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 97,
+      "cumulativePoints": 147,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 97,
+      "cumulativePoints": 145,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 97,
+      "cumulativePoints": 141,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 97,
+      "cumulativePoints": 140,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 97,
+      "cumulativePoints": 137,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 97,
+      "cumulativePoints": 131,
+      "fulltreffer": 5,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 97,
+      "cumulativePoints": 130,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 97,
+      "cumulativePoints": 109,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 98,
+      "cumulativePoints": 167,
+      "fulltreffer": 12,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 98,
+      "cumulativePoints": 162,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 98,
+      "cumulativePoints": 155,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 98,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 98,
+      "cumulativePoints": 149,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 98,
+      "cumulativePoints": 147,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 98,
+      "cumulativePoints": 143,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 98,
+      "cumulativePoints": 142,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 98,
+      "cumulativePoints": 139,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 98,
+      "cumulativePoints": 134,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 98,
+      "cumulativePoints": 130,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 98,
+      "cumulativePoints": 109,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 99,
+      "cumulativePoints": 167,
+      "fulltreffer": 12,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 99,
+      "cumulativePoints": 162,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 99,
+      "cumulativePoints": 155,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 99,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 99,
+      "cumulativePoints": 149,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 99,
+      "cumulativePoints": 147,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 99,
+      "cumulativePoints": 143,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 99,
+      "cumulativePoints": 142,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 99,
+      "cumulativePoints": 139,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 99,
+      "cumulativePoints": 134,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 99,
+      "cumulativePoints": 130,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 99,
+      "cumulativePoints": 113,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 100,
+      "cumulativePoints": 167,
+      "fulltreffer": 12,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 100,
+      "cumulativePoints": 164,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 100,
+      "cumulativePoints": 155,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 100,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 100,
+      "cumulativePoints": 149,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 100,
+      "cumulativePoints": 147,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 100,
+      "cumulativePoints": 143,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 100,
+      "cumulativePoints": 142,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 100,
+      "cumulativePoints": 139,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 100,
+      "cumulativePoints": 134,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 100,
+      "cumulativePoints": 130,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 100,
+      "cumulativePoints": 113,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 101,
+      "cumulativePoints": 167,
+      "fulltreffer": 12,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 101,
+      "cumulativePoints": 164,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 101,
+      "cumulativePoints": 155,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 101,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 4
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 101,
+      "cumulativePoints": 149,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 101,
+      "cumulativePoints": 147,
+      "fulltreffer": 13,
+      "rank": 6
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 101,
+      "cumulativePoints": 147,
+      "fulltreffer": 9,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 101,
+      "cumulativePoints": 142,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 101,
+      "cumulativePoints": 139,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 101,
+      "cumulativePoints": 138,
+      "fulltreffer": 6,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 101,
+      "cumulativePoints": 130,
+      "fulltreffer": 8,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 101,
+      "cumulativePoints": 117,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 102,
+      "cumulativePoints": 173,
+      "fulltreffer": 13,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 102,
+      "cumulativePoints": 164,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 102,
+      "cumulativePoints": 159,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 102,
+      "cumulativePoints": 153,
+      "fulltreffer": 14,
+      "rank": 4
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 102,
+      "cumulativePoints": 153,
+      "fulltreffer": 10,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 102,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 6
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 102,
+      "cumulativePoints": 149,
+      "fulltreffer": 14,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 102,
+      "cumulativePoints": 146,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 102,
+      "cumulativePoints": 144,
+      "fulltreffer": 7,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 102,
+      "cumulativePoints": 143,
+      "fulltreffer": 10,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 102,
+      "cumulativePoints": 136,
+      "fulltreffer": 9,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 102,
+      "cumulativePoints": 117,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 103,
+      "cumulativePoints": 175,
+      "fulltreffer": 13,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 103,
+      "cumulativePoints": 164,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 103,
+      "cumulativePoints": 159,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 103,
+      "cumulativePoints": 155,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 103,
+      "cumulativePoints": 153,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 103,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 6
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 103,
+      "cumulativePoints": 151,
+      "fulltreffer": 14,
+      "rank": 7
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 103,
+      "cumulativePoints": 146,
+      "fulltreffer": 7,
+      "rank": 8
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 103,
+      "cumulativePoints": 144,
+      "fulltreffer": 7,
+      "rank": 9
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 103,
+      "cumulativePoints": 143,
+      "fulltreffer": 10,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 103,
+      "cumulativePoints": 136,
+      "fulltreffer": 9,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 103,
+      "cumulativePoints": 119,
+      "fulltreffer": 7,
+      "rank": 12
+    },
+    {
+      "userId": 266932,
+      "matchNumber": 104,
+      "cumulativePoints": 175,
+      "fulltreffer": 13,
+      "rank": 1
+    },
+    {
+      "userId": 8289974,
+      "matchNumber": 104,
+      "cumulativePoints": 164,
+      "fulltreffer": 13,
+      "rank": 2
+    },
+    {
+      "userId": 10254970,
+      "matchNumber": 104,
+      "cumulativePoints": 159,
+      "fulltreffer": 13,
+      "rank": 3
+    },
+    {
+      "userId": 8816309,
+      "matchNumber": 104,
+      "cumulativePoints": 155,
+      "fulltreffer": 10,
+      "rank": 4
+    },
+    {
+      "userId": 6839083,
+      "matchNumber": 104,
+      "cumulativePoints": 153,
+      "fulltreffer": 14,
+      "rank": 5
+    },
+    {
+      "userId": 12490218,
+      "matchNumber": 104,
+      "cumulativePoints": 153,
+      "fulltreffer": 9,
+      "rank": 6
+    },
+    {
+      "userId": 171508,
+      "matchNumber": 104,
+      "cumulativePoints": 152,
+      "fulltreffer": 7,
+      "rank": 7
+    },
+    {
+      "userId": 643505,
+      "matchNumber": 104,
+      "cumulativePoints": 151,
+      "fulltreffer": 14,
+      "rank": 8
+    },
+    {
+      "userId": 3827743,
+      "matchNumber": 104,
+      "cumulativePoints": 149,
+      "fulltreffer": 10,
+      "rank": 9
+    },
+    {
+      "userId": 6522849,
+      "matchNumber": 104,
+      "cumulativePoints": 144,
+      "fulltreffer": 7,
+      "rank": 10
+    },
+    {
+      "userId": 11248082,
+      "matchNumber": 104,
+      "cumulativePoints": 136,
+      "fulltreffer": 9,
+      "rank": 11
+    },
+    {
+      "userId": 10523972,
+      "matchNumber": 104,
+      "cumulativePoints": 119,
+      "fulltreffer": 7,
+      "rank": 12
+    }
+  ]
+}
