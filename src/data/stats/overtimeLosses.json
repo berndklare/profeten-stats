@@ -1,0 +1,1472 @@
+{
+  "summary": [
+    {
+      "userId": 266932,
+      "totalPointsLost": 10,
+      "affectedMatchCount": 5
+    },
+    {
+      "userId": 8289974,
+      "totalPointsLost": 9,
+      "affectedMatchCount": 5
+    },
+    {
+      "userId": 10254970,
+      "totalPointsLost": 6,
+      "affectedMatchCount": 4
+    },
+    {
+      "userId": 8816309,
+      "totalPointsLost": 5,
+      "affectedMatchCount": 3
+    },
+    {
+      "userId": 6839083,
+      "totalPointsLost": 5,
+      "affectedMatchCount": 3
+    },
+    {
+      "userId": 12490218,
+      "totalPointsLost": 11,
+      "affectedMatchCount": 6
+    },
+    {
+      "userId": 171508,
+      "totalPointsLost": 7,
+      "affectedMatchCount": 4
+    },
+    {
+      "userId": 643505,
+      "totalPointsLost": 20,
+      "affectedMatchCount": 5
+    },
+    {
+      "userId": 3827743,
+      "totalPointsLost": 3,
+      "affectedMatchCount": 2
+    },
+    {
+      "userId": 6522849,
+      "totalPointsLost": 18,
+      "affectedMatchCount": 8
+    },
+    {
+      "userId": 11248082,
+      "totalPointsLost": 10,
+      "affectedMatchCount": 6
+    },
+    {
+      "userId": 10523972,
+      "totalPointsLost": 16,
+      "affectedMatchCount": 6
+    }
+  ],
+  "detail": [
+    {
+      "matchId": 729559,
+      "userId": 266932,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 8289974,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 10254970,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 8816309,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 6839083,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 12490218,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 171508,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 643505,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 3827743,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 6522849,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 11248082,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729559,
+      "userId": 10523972,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729606,
+      "userId": 6522849,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729658,
+      "userId": 266932,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729658,
+      "userId": 8289974,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729658,
+      "userId": 12490218,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729658,
+      "userId": 6522849,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729588,
+      "userId": 10254970,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729588,
+      "userId": 8816309,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729588,
+      "userId": 12490218,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729592,
+      "userId": 6839083,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729656,
+      "userId": 11248082,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729591,
+      "userId": 11248082,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729587,
+      "userId": 10523972,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729595,
+      "userId": 8289974,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729595,
+      "userId": 171508,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729595,
+      "userId": 6522849,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729648,
+      "userId": 8289974,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729647,
+      "userId": 12490218,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 0,
+      "pointsLost": 3
+    },
+    {
+      "matchId": 729647,
+      "userId": 6522849,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729647,
+      "userId": 11248082,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 0,
+      "pointsLost": 3
+    },
+    {
+      "matchId": 729647,
+      "userId": 10523972,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 0,
+      "pointsLost": 3
+    },
+    {
+      "matchId": 729590,
+      "userId": 266932,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729590,
+      "userId": 10254970,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 729660,
+      "userId": 6839083,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729660,
+      "userId": 171508,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729594,
+      "userId": 10254970,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 729594,
+      "userId": 11248082,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 674655,
+      "userId": 643505,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674655,
+      "userId": 10523972,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674656,
+      "userId": 171508,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 266932,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 8289974,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 8816309,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 12490218,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 6522849,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 674654,
+      "userId": 10523972,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 0,
+      "pointsLost": 3
+    },
+    {
+      "matchId": 675244,
+      "userId": 643505,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 0,
+      "pointsLost": 6
+    },
+    {
+      "matchId": 675244,
+      "userId": 6522849,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 4,
+      "pointsFinal": 0,
+      "pointsLost": 4
+    },
+    {
+      "matchId": 675231,
+      "userId": 12490218,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 675231,
+      "userId": 3827743,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 675231,
+      "userId": 11248082,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 3,
+      "pointsFinal": 2,
+      "pointsLost": 1
+    },
+    {
+      "matchId": 675247,
+      "userId": 6522849,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "partiallyCorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 4,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 675226,
+      "userId": 643505,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 4,
+      "pointsFinal": 0,
+      "pointsLost": 4
+    },
+    {
+      "matchId": 675233,
+      "userId": 266932,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 2,
+      "pointsFinal": 0,
+      "pointsLost": 2
+    },
+    {
+      "matchId": 675238,
+      "userId": 643505,
+      "resultTypeAt90": "correct",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 6,
+      "pointsFinal": 0,
+      "pointsLost": 6
+    },
+    {
+      "matchId": 675238,
+      "userId": 10523972,
+      "resultTypeAt90": "partiallyCorrect",
+      "resultTypeFinal": "incorrect",
+      "pointsAt90": 4,
+      "pointsFinal": 0,
+      "pointsLost": 4
+    }
+  ],
+  "affectedMatches": [
+    {
+      "matchId": 729559,
+      "matchNumber": 5,
+      "startDate": "2026-06-13T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "QAT",
+      "awayCode": "SUI",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 17,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Breel Embolo",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 5,
+          "side": "home",
+          "scorerName": "Boualem Khoukhi",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729606,
+      "matchNumber": 17,
+      "startDate": "2026-06-16T19:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "FRA",
+      "awayCode": "SEN",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 66,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Kylian Mbappe",
+          "isDecisive": false
+        },
+        {
+          "minute": 82,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Bradley Barcola",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 5,
+          "side": "away",
+          "scorerName": "Ibrahim Mbaye",
+          "isDecisive": true
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 6,
+          "side": "home",
+          "scorerName": "Kylian Mbappe",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729658,
+      "matchNumber": 18,
+      "startDate": "2026-06-16T22:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "IRQ",
+      "awayCode": "NOR",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 3,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 4,
+      "goals": [
+        {
+          "minute": 29,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 39,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Aymen Hussein",
+          "isDecisive": false
+        },
+        {
+          "minute": 43,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 77,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Leo Østigård",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 7,
+          "side": "away",
+          "scorerName": "Aymen Hussein",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729588,
+      "matchNumber": 20,
+      "startDate": "2026-06-17T04:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "AUT",
+      "awayCode": "JOR",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 21,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Romano Schmid",
+          "isDecisive": false
+        },
+        {
+          "minute": 50,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ali Iyad Olwan",
+          "isDecisive": false
+        },
+        {
+          "minute": 77,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Yazan Arab",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 12,
+          "side": "home",
+          "scorerName": "Marko Arnautovic",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729592,
+      "matchNumber": 23,
+      "startDate": "2026-06-17T23:00:00Z",
+      "label": "Gruppespill, runde 1",
+      "homeCode": "GHA",
+      "awayCode": "PAN",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 0,
+      "goals": [
+        {
+          "minute": 90,
+          "minutesPlus": 5,
+          "side": "home",
+          "scorerName": "Caleb Yirenkyi",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729656,
+      "matchNumber": 26,
+      "startDate": "2026-06-18T19:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "SUI",
+      "awayCode": "BIH",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 3,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 4,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 74,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Johan Manzambi",
+          "isDecisive": false
+        },
+        {
+          "minute": 85,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Ruben Vargas",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Johan Manzambi",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 3,
+          "side": "away",
+          "scorerName": "Ermin Mahmic",
+          "isDecisive": true
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 7,
+          "side": "home",
+          "scorerName": "Granit Xhaka",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729591,
+      "matchNumber": 34,
+      "startDate": "2026-06-20T20:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "GER",
+      "awayCode": "CIV",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 2,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 30,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Franck Kessie",
+          "isDecisive": false
+        },
+        {
+          "minute": 68,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Deniz Undav",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 4,
+          "side": "home",
+          "scorerName": "Deniz Undav",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729587,
+      "matchNumber": 41,
+      "startDate": "2026-06-22T17:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "ARG",
+      "awayCode": "AUT",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 2,
+      "awayScoreFinal": 0,
+      "goals": [
+        {
+          "minute": 39,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Lionel Messi",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 5,
+          "side": "home",
+          "scorerName": "Lionel Messi",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729595,
+      "matchNumber": 43,
+      "startDate": "2026-06-23T00:00:00Z",
+      "label": "Gruppespill, runde 2",
+      "homeCode": "NOR",
+      "awayCode": "SEN",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 3,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 2,
+      "goals": [
+        {
+          "minute": 43,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Marcus Holmgren Pedersen",
+          "isDecisive": false
+        },
+        {
+          "minute": 48,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 53,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ismaila Sarr",
+          "isDecisive": false
+        },
+        {
+          "minute": 58,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 3,
+          "side": "away",
+          "scorerName": "Ismaila Sarr",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729648,
+      "matchNumber": 54,
+      "startDate": "2026-06-25T01:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "CZE",
+      "awayCode": "MEX",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 0,
+      "awayScoreFinal": 3,
+      "goals": [
+        {
+          "minute": 55,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Mateo Chavez Garcia",
+          "isDecisive": false
+        },
+        {
+          "minute": 61,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Julian Quinones",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 4,
+          "side": "away",
+          "scorerName": "Alvaro Fidalgo",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729647,
+      "matchNumber": 60,
+      "startDate": "2026-06-26T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "TUR",
+      "awayCode": "USA",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 2,
+      "goals": [
+        {
+          "minute": 3,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Auston Trusty",
+          "isDecisive": false
+        },
+        {
+          "minute": 10,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Arda Guler",
+          "isDecisive": false
+        },
+        {
+          "minute": 31,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Baris Alper Yilmaz",
+          "isDecisive": false
+        },
+        {
+          "minute": 49,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Sebastian Berhalter",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 8,
+          "side": "home",
+          "scorerName": "Kaan Ayhan",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729590,
+      "matchNumber": 61,
+      "startDate": "2026-06-26T19:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "NOR",
+      "awayCode": "FRA",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 3,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 4,
+      "goals": [
+        {
+          "minute": 7,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ousmane Dembele",
+          "isDecisive": false
+        },
+        {
+          "minute": 20,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ousmane Dembele",
+          "isDecisive": false
+        },
+        {
+          "minute": 21,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Thelo Aasgaard",
+          "isDecisive": false
+        },
+        {
+          "minute": 32,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ousmane Dembele",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 4,
+          "side": "away",
+          "scorerName": "Desire Doue",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729660,
+      "matchNumber": 70,
+      "startDate": "2026-06-27T23:30:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "COD",
+      "awayCode": "UZB",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 10,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Eldor Shomurodov",
+          "isDecisive": false
+        },
+        {
+          "minute": 68,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Yoane Wissa",
+          "isDecisive": false
+        },
+        {
+          "minute": 78,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Fiston Kalala Mayele",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 1,
+          "side": "home",
+          "scorerName": "Yoane Wissa",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 729594,
+      "matchNumber": 71,
+      "startDate": "2026-06-28T02:00:00Z",
+      "label": "Gruppespill, runde 3",
+      "homeCode": "DZA",
+      "awayCode": "AUT",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 3,
+      "goals": [
+        {
+          "minute": 28,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Marko Arnautovic",
+          "isDecisive": false
+        },
+        {
+          "minute": 45,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Rafik Belghali",
+          "isDecisive": false
+        },
+        {
+          "minute": 55,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Marcel Sabitzer",
+          "isDecisive": false
+        },
+        {
+          "minute": 60,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Riyad Mahrez",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 3,
+          "side": "home",
+          "scorerName": "Riyad Mahrez",
+          "isDecisive": true
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 6,
+          "side": "away",
+          "scorerName": "Sasa Kalajdzic",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 674655,
+      "matchNumber": 73,
+      "startDate": "2026-06-28T19:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "RSA",
+      "awayCode": "CAN",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 0,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 90,
+          "minutesPlus": 2,
+          "side": "away",
+          "scorerName": "Stephen Eustaquio",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 674656,
+      "matchNumber": 74,
+      "startDate": "2026-06-29T17:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "BRA",
+      "awayCode": "JPN",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 2,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 29,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Kaishu Sano",
+          "isDecisive": false
+        },
+        {
+          "minute": 56,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Casemiro",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 6,
+          "side": "home",
+          "scorerName": "Gabriel Martinelli",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 674654,
+      "matchNumber": 76,
+      "startDate": "2026-06-30T01:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "NED",
+      "awayCode": "MAR",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 72,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Cody Gakpo",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 1,
+          "side": "away",
+          "scorerName": "Issa Diop",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675244,
+      "matchNumber": 84,
+      "startDate": "2026-07-02T23:00:00Z",
+      "label": "Sekstendedelsfinale",
+      "homeCode": "POR",
+      "awayCode": "CRO",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 2,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 53,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Ivan Perisic",
+          "isDecisive": false
+        },
+        {
+          "minute": 68,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Cristiano Ronaldo",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 4,
+          "side": "home",
+          "scorerName": "Goncalo Ramos",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675231,
+      "matchNumber": 89,
+      "startDate": "2026-07-04T17:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "CAN",
+      "awayCode": "MAR",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 0,
+      "awayScoreFinal": 3,
+      "goals": [
+        {
+          "minute": 50,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Azzedine Ounahi",
+          "isDecisive": false
+        },
+        {
+          "minute": 82,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Azzedine Ounahi",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 8,
+          "side": "away",
+          "scorerName": "Soufiane Rahimi",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675247,
+      "matchNumber": 91,
+      "startDate": "2026-07-05T20:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "BRA",
+      "awayCode": "NOR",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 2,
+      "goals": [
+        {
+          "minute": 80,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Erling Braut Haaland",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 10,
+          "side": "home",
+          "scorerName": "Neymar",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675226,
+      "matchNumber": 93,
+      "startDate": "2026-07-06T19:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "POR",
+      "awayCode": "ESP",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 0,
+      "awayScoreAt90": 0,
+      "homeScoreFinal": 0,
+      "awayScoreFinal": 1,
+      "goals": [
+        {
+          "minute": 90,
+          "minutesPlus": 1,
+          "side": "away",
+          "scorerName": "Mikel Merino",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675233,
+      "matchNumber": 95,
+      "startDate": "2026-07-07T16:00:00Z",
+      "label": "Åttedelsfinale",
+      "homeCode": "ARG",
+      "awayCode": "EGY",
+      "pointsMultiplier": 1,
+      "homeScoreAt90": 2,
+      "awayScoreAt90": 2,
+      "homeScoreFinal": 3,
+      "awayScoreFinal": 2,
+      "goals": [
+        {
+          "minute": 14,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Yasser El Hanafi",
+          "isDecisive": false
+        },
+        {
+          "minute": 67,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Mostafa Mohamed Zaki Abdelraouf",
+          "isDecisive": false
+        },
+        {
+          "minute": 79,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Cristian Romero",
+          "isDecisive": false
+        },
+        {
+          "minute": 84,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Lionel Messi",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 3,
+          "side": "home",
+          "scorerName": "Enzo Fernandez",
+          "isDecisive": true
+        }
+      ]
+    },
+    {
+      "matchId": 675238,
+      "matchNumber": 102,
+      "startDate": "2026-07-15T19:00:00Z",
+      "label": "Semifinale",
+      "homeCode": "ENG",
+      "awayCode": "ARG",
+      "pointsMultiplier": 2,
+      "homeScoreAt90": 1,
+      "awayScoreAt90": 1,
+      "homeScoreFinal": 1,
+      "awayScoreFinal": 2,
+      "goals": [
+        {
+          "minute": 55,
+          "minutesPlus": null,
+          "side": "home",
+          "scorerName": "Anthony Gordon",
+          "isDecisive": false
+        },
+        {
+          "minute": 85,
+          "minutesPlus": null,
+          "side": "away",
+          "scorerName": "Enzo Fernandez",
+          "isDecisive": false
+        },
+        {
+          "minute": 90,
+          "minutesPlus": 2,
+          "side": "away",
+          "scorerName": "Lautaro Martinez",
+          "isDecisive": true
+        }
+      ]
+    }
+  ]
+}

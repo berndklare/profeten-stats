@@ -1,0 +1,25 @@
+.resetButton {
+  background: none;
+  border: none;
+  padding: var(--space-2) 0;
+  font: inherit;
+  font-weight: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.sortIconInactive {
+  color: var(--gray-8);
+}
+
+.row[data-own-row="true"] {
+  background: var(--accent-a3);
+  font-weight: 600;
+}
+
+.matchCard {
+  border: 1px solid var(--gray-a5);
+  border-radius: var(--radius-3);
+  background: var(--gray-a2);
+  padding: var(--space-3);
+}

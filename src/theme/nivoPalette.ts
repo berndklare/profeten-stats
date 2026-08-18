@@ -116,8 +116,10 @@ export function getActiveAccentHex(): string {
 
 export interface RankedBarPalette {
   colorForRank: (index: number, total: number) => string;
+  colorForValue: (value: number, max: number) => string;
   activeFill: string;
   activeBorder: string;
+  segmentBorder: string;
 }
 
 /**
@@ -128,9 +130,19 @@ export interface RankedBarPalette {
  * interpolates linearly between the mode's two anchors by
  * `index / (total - 1)`; same-hue endpoints already vary monotonically in
  * lightness, so a plain RGB lerp is enough (no OKLab math needed here).
+ * `colorForValue` is the same ramp driven by a continuous magnitude
+ * instead of a discrete rank — used by `RankedBarChart`'s segmented mode
+ * to color each segment by where it *ends* on the shared axis (dark near
+ * zero, brightest only at the chart's overall max — so only the single
+ * longest bar's final segment ever reaches full brightness), rather than
+ * by its position within its own bar.
  * `activeFill`/`activeBorder` mark the "this is you" bar distinctly from
  * the rank ramp — mode-invariant on purpose, same reasoning as the header
  * chrome buttons: it should always read as "the highlighted one."
+ * `segmentBorder` is the ramp's own dark anchor, reused as a fixed border
+ * color for every segment of a stacked/segmented bar (see
+ * `RankedBarChart`'s segmented mode) — distinct from `activeBorder`, which
+ * stays reserved for "this is you" so the two signals never collide.
  */
 export function getRankedBarPalette(theme: ThemeMode): RankedBarPalette {
   const anchors = RANK_ANCHORS[theme];
@@ -139,7 +151,12 @@ export function getRankedBarPalette(theme: ThemeMode): RankedBarPalette {
       const t = total <= 1 ? 0 : index / (total - 1);
       return lerpHex(anchors.light, anchors.dark, t);
     },
+    colorForValue: (value, max) => {
+      const t = max <= 0 ? 0 : Math.min(1, Math.max(0, value / max));
+      return lerpHex(anchors.dark, anchors.light, t);
+    },
     activeFill: ACTIVE_FILL,
     activeBorder: ACTIVE_BORDER,
+    segmentBorder: anchors.dark,
   };
 }

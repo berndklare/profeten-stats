@@ -52,6 +52,13 @@ export interface TournamentInfo {
   round?: string;
 }
 
+export interface EventResult {
+  period1Score: number;
+  period2Score: number;
+  runningScore: number;
+  regularTimeScore: number;
+}
+
 export interface EventEntry {
   id: number;
   startDate: string;
@@ -62,6 +69,7 @@ export interface EventEntry {
       awardModifier?: number;
     };
   };
+  results?: Record<string, EventResult>;
 }
 
 export interface ParticipantEntry {
@@ -73,4 +81,35 @@ export interface ParticipantEntry {
 export interface ScheduleFile {
   events: Record<string, EventEntry>;
   participants: Record<string, ParticipantEntry>;
+}
+
+export interface ReportElapsed {
+  minutes?: number;
+  minutesPlus?: number;
+}
+
+export interface ScoreChangeParticipants {
+  teamId: number;
+  goalScorerId?: number;
+  assistantId?: number;
+}
+
+export interface ReportEntry {
+  type: string;
+  subtype?: string;
+  elapsed: ReportElapsed;
+  sortOrder: number;
+  participants?: ScoreChangeParticipants;
+  currentScores?: Record<string, number>;
+}
+
+export interface ReportParticipant {
+  id: number;
+  type: string;
+  name?: string;
+}
+
+export interface MatchReportFile {
+  report: ReportEntry[];
+  participants: Record<string, ReportParticipant>;
 }

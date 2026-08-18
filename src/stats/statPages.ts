@@ -3,6 +3,7 @@ import { AccumulatedPointsPage } from "../pages/AccumulatedPointsPage";
 import { ComingSoonPage } from "../pages/ComingSoonPage";
 import { LeagueOverTimePage } from "../pages/LeagueOverTimePage";
 import { LeagueTablePage } from "../pages/LeagueTablePage";
+import { OvertimeLossesPage } from "../pages/OvertimeLossesPage";
 
 export interface StatPage {
   slug: string;
@@ -21,6 +22,11 @@ export const STAT_PAGES: StatPage[] = [
     slug: "poengutvikling",
     titleNo: "Poengutvikling",
     Component: AccumulatedPointsPage,
+  },
+  {
+    slug: "tilleggstid",
+    titleNo: "Poeng tapt i overtid",
+    Component: OvertimeLossesPage,
   },
   { slug: "kommer-snart", titleNo: "Kommer snart", Component: ComingSoonPage },
 ];
