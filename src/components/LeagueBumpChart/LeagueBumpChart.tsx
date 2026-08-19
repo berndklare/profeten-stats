@@ -1,4 +1,5 @@
-import { ResponsiveBump } from "@nivo/bump";
+import { Bump } from "@nivo/bump";
+import { ResponsiveWrapper } from "@nivo/core";
 import { Box } from "@radix-ui/themes";
 import type { RosterEntry } from "../../data/roster";
 import {
@@ -31,7 +32,78 @@ interface BumpSerieDatum {
 
 const MARGIN = { top: 24, right: 150, bottom: 32, left: 32 };
 const RANK_TICKS = Array.from({ length: 12 }, (_, index) => index + 1);
-const X_TICK_CANDIDATES = [1, 20, 40, 60, 80, 100];
+const MAX_VISIBLE_MATCHES = 10;
+// d3's scalePoint outer padding, used for both Bump's x- and y-scale.
+// Pinned explicitly (passed to <Bump> below) rather than left to Nivo's
+// matching default, because FixedRankAxis's label math and the pan-offset
+// math both depend on this exact constant staying fixed across releases.
+const SCALE_OUTER_PADDING = 0.5;
+// Settles just before the next autoplay tick (LeagueOverTimePage's
+// PLAY_INTERVAL_MS = 500ms) so one slide finishes before the next begins.
+const PAN_TRANSITION = "transform 480ms linear";
+
+/**
+ * Replicates Nivo's own `axisLeft` (rank ticks + "Plassering" legend) as a
+ * plain, non-panned overlay. Rank is x-independent — its scale never
+ * changes shape (always 12 players, always fully ranked) — so it must stay
+ * pinned to the visible viewport's left edge instead of panning along with
+ * match history the way `axisBottom` correctly does.
+ *
+ * Tick positions use the exact same d3 `scalePoint` formula Nivo uses
+ * internally (`step * (i + padding)`, domain length 12,
+ * `padding = SCALE_OUTER_PADDING`), so labels land exactly on the real
+ * gridlines/line endpoints in the panned chart beside it.
+ */
+function FixedRankAxis({ height }: { height: number }) {
+  const innerHeight = height - MARGIN.top - MARGIN.bottom;
+  return (
+    <Box
+      position="absolute"
+      top="0"
+      left="0"
+      width={`${MARGIN.left}px`}
+      height={`${height}px`}
+      style={{ pointerEvents: "none" }}
+    >
+      {RANK_TICKS.map((rank) => (
+        <Box
+          key={rank}
+          position="absolute"
+          left="0"
+          top={`${
+            MARGIN.top +
+            ((rank - 1 + SCALE_OUTER_PADDING) / RANK_TICKS.length) * innerHeight
+          }px`}
+          width={`${MARGIN.left - 6}px`}
+          style={{
+            transform: "translateY(-50%)",
+            fontSize: 12,
+            fontFamily: "inherit",
+            color: "var(--gray-11)",
+            textAlign: "right",
+          }}
+        >
+          {rank}
+        </Box>
+      ))}
+      <Box
+        position="absolute"
+        left="2px"
+        top={`${MARGIN.top + innerHeight / 2}px`}
+        style={{
+          transform: "translate(0, -50%) rotate(-90deg)",
+          transformOrigin: "left center",
+          fontSize: 12,
+          fontFamily: "inherit",
+          color: "var(--gray-12)",
+          whiteSpace: "nowrap",
+        }}
+      >
+        Plassering
+      </Box>
+    </Box>
+  );
+}
 
 /**
  * The one place bump-chart coloring/theming lives, mirroring
@@ -67,6 +139,10 @@ const X_TICK_CANDIDATES = [1, 20, 40, 60, 80, 100];
  * curve morphing (the visible `<path>` itself already renders with
  * `pointer-events: none` in Nivo's own markup; only the separate wide
  * hit-strip needed blocking).
+ *
+ * The chart only ever shows the last MAX_VISIBLE_MATCHES matches, but that
+ * windowing is done with CSS panning, not by trimming `data` — see the
+ * "pin history, pan instead of re-tween" plan/comments below for why.
  */
 export function LeagueBumpChart({
   standings,
@@ -110,6 +186,14 @@ export function LeagueBumpChart({
     (a, b) => Number(isActive(a.userId)) - Number(isActive(b.userId)),
   );
 
+  // `data` intentionally always grows from match 1 (never windowed/trimmed
+  // at the front) — see FixedRankAxis's doc comment and the plan notes:
+  // trimming old matches out of `data` is what caused Nivo's x-scale
+  // domain to reshuffle every tick and wobble already-drawn history.
+  // Showing only the last MAX_VISIBLE_MATCHES matches is instead done by
+  // panning a wider-than-visible render (below), never by shrinking `data`.
+  const windowStart = Math.max(1, upToMatchNumber - MAX_VISIBLE_MATCHES + 1);
+
   const data: BumpSerieDatum[] = drawOrderedPlayers.map((player) => ({
     id: String(player.userId),
     data: standings
@@ -121,12 +205,10 @@ export function LeagueBumpChart({
       .map((row) => ({ x: row.matchNumber, y: row.rank })),
   }));
 
-  const xTickValues = X_TICK_CANDIDATES.filter(
-    (value) => value <= upToMatchNumber,
+  const xTickValues = Array.from(
+    { length: upToMatchNumber - windowStart + 1 },
+    (_, index) => windowStart + index,
   );
-  if (xTickValues[xTickValues.length - 1] !== upToMatchNumber) {
-    xTickValues.push(upToMatchNumber);
-  }
 
   return (
     <Box
@@ -138,61 +220,104 @@ export function LeagueBumpChart({
       aria-label={ariaLabel}
       style={{ pointerEvents: "none" }}
     >
-      <ResponsiveBump
-        // `defaultActiveSerieIds` only seeds Nivo's internal state once,
-        // on mount — it does not resync on later prop changes (confirmed
-        // in `@nivo/bump`'s source: it feeds a plain `useState`). Keying
-        // on the active set forces a remount whenever the signed-in
-        // identity changes (a rare, deliberate action) so the seed is
-        // fresh; per-match `data`/`upToMatchNumber` updates don't touch
-        // this key, so the frequent animation ticks stay unaffected.
-        key={activeUserIds.join(",") || "none"}
-        data={data}
-        margin={MARGIN}
-        interpolation="smooth"
-        colors={(serie) => {
-          if (isActive(Number(serie.id))) {
-            return activeAccent;
-          }
-          return hasActivePlayer
-            ? (mutedColorByUserId.get(serie.id) ?? activeAccent)
-            : (colorByUserId.get(serie.id) ?? activeAccent);
+      <ResponsiveWrapper>
+        {({ width, height }: { width: number; height: number }) => {
+          // d3's scalePoint places point i (of N total) at
+          // step * (i + padding), step = rangeWidth / (N - 1 + 2*padding).
+          // With padding = 0.5, step = rangeWidth / N. Keeping
+          // rangeWidth = slotWidth * N for the current match count N makes
+          // step — and therefore every existing point's pixel position —
+          // exactly constant as N grows one match at a time, which is what
+          // stops history from ever re-tweening (see plan notes above).
+          const visibleInnerWidth = Math.max(
+            width - MARGIN.left - MARGIN.right,
+            0,
+          );
+          const slotWidth = visibleInnerWidth / MAX_VISIBLE_MATCHES;
+          const chartInnerWidth = slotWidth * upToMatchNumber;
+          const chartWidth = chartInnerWidth + MARGIN.left + MARGIN.right;
+          const panOffsetPx = slotWidth * (windowStart - 1);
+
+          return (
+            <Box
+              position="relative"
+              width={`${width}px`}
+              height={`${height}px`}
+            >
+              <Box
+                width={`${chartWidth}px`}
+                height={`${height}px`}
+                style={{
+                  transform: `translateX(-${panOffsetPx}px)`,
+                  transition: PAN_TRANSITION,
+                }}
+              >
+                <Bump
+                  // `defaultActiveSerieIds` only seeds Nivo's internal
+                  // state once, on mount — it does not resync on later
+                  // prop changes (confirmed in `@nivo/bump`'s source: it
+                  // feeds a plain `useState`). Keying on the active set
+                  // forces a remount whenever the signed-in identity
+                  // changes (a rare, deliberate action) so the seed is
+                  // fresh; per-match `data`/`upToMatchNumber` updates
+                  // don't touch this key, so the frequent animation ticks
+                  // stay unaffected.
+                  key={activeUserIds.join(",") || "none"}
+                  width={chartWidth}
+                  height={height}
+                  data={data}
+                  margin={MARGIN}
+                  interpolation="smooth"
+                  xOuterPadding={SCALE_OUTER_PADDING}
+                  yOuterPadding={SCALE_OUTER_PADDING}
+                  colors={(serie) => {
+                    if (isActive(Number(serie.id))) {
+                      return activeAccent;
+                    }
+                    return hasActivePlayer
+                      ? (mutedColorByUserId.get(serie.id) ?? activeAccent)
+                      : (colorByUserId.get(serie.id) ?? activeAccent);
+                  }}
+                  lineWidth={2}
+                  activeLineWidth={3.5}
+                  inactiveLineWidth={2}
+                  opacity={1}
+                  activeOpacity={1}
+                  inactiveOpacity={1}
+                  isInteractive
+                  useMesh={false}
+                  defaultActiveSerieIds={activeUserIds}
+                  pointSize={0}
+                  activePointSize={0}
+                  inactivePointSize={0}
+                  pointBorderWidth={0}
+                  activePointBorderWidth={0}
+                  inactivePointBorderWidth={0}
+                  endLabel={(serie) =>
+                    displayNameByUserId.get(serie.id) ?? serie.id
+                  }
+                  endLabelPadding={8}
+                  endLabelTextColor="var(--gray-12)"
+                  theme={nivoTheme}
+                  enableGridX={false}
+                  enableGridY
+                  axisTop={null}
+                  // Rendered separately by FixedRankAxis instead, since
+                  // this axis must not pan along with the data below.
+                  axisLeft={null}
+                  axisBottom={{
+                    tickValues: xTickValues,
+                    legend: "Kamp nr.",
+                    legendPosition: "middle",
+                    legendOffset: 26,
+                  }}
+                />
+              </Box>
+              <FixedRankAxis height={height} />
+            </Box>
+          );
         }}
-        lineWidth={2}
-        activeLineWidth={3.5}
-        inactiveLineWidth={2}
-        opacity={1}
-        activeOpacity={1}
-        inactiveOpacity={1}
-        isInteractive
-        useMesh={false}
-        defaultActiveSerieIds={activeUserIds}
-        pointSize={0}
-        activePointSize={0}
-        inactivePointSize={0}
-        pointBorderWidth={0}
-        activePointBorderWidth={0}
-        inactivePointBorderWidth={0}
-        endLabel={(serie) => displayNameByUserId.get(serie.id) ?? serie.id}
-        endLabelPadding={8}
-        endLabelTextColor="var(--gray-12)"
-        theme={nivoTheme}
-        enableGridX={false}
-        enableGridY
-        axisTop={null}
-        axisLeft={{
-          tickValues: RANK_TICKS,
-          legend: "Plassering",
-          legendPosition: "middle",
-          legendOffset: -28,
-        }}
-        axisBottom={{
-          tickValues: xTickValues,
-          legend: "Kamp nr.",
-          legendPosition: "middle",
-          legendOffset: 26,
-        }}
-      />
+      </ResponsiveWrapper>
     </Box>
   );
 }
