@@ -21,7 +21,7 @@ interface AccumulatedPointsLineChartProps {
 
 type PointsSeries = LineSeries & { id: string };
 
-const MARGIN = { top: 24, right: 150, bottom: 32, left: 48 };
+const MARGIN = { top: 24, right: 100, bottom: 32, left: 48 };
 const X_TICK_CANDIDATES = [1, 20, 40, 60, 80, 100];
 const ACTIVE_LINE_WIDTH = 3.5;
 const LINE_WIDTH = 2;
@@ -100,7 +100,7 @@ function declutterLabels(items: LabelPlacement[], minGap: number): void {
 }
 
 function makeEndLabelsLayer(
-  displayNameByUserId: Map<string, string>,
+  shortNameByUserId: Map<string, string>,
 ): LineCustomSvgLayer<PointsSeries> {
   return function EndLabelsLayer({ series }) {
     const placements: LabelPlacement[] = series
@@ -111,7 +111,7 @@ function makeEndLabelsLayer(
         }
         return {
           id: String(serie.id),
-          name: displayNameByUserId.get(String(serie.id)) ?? String(serie.id),
+          name: shortNameByUserId.get(String(serie.id)) ?? String(serie.id),
           x: lastPoint.position.x + 8,
           anchorY: lastPoint.position.y,
           y: lastPoint.position.y,
@@ -164,8 +164,8 @@ export function AccumulatedPointsLineChart({
   const activeAccent = getActiveAccentHex();
   const hasActivePlayer = players.some((player) => isActive(player.userId));
 
-  const displayNameByUserId = new Map(
-    players.map((player) => [String(player.userId), player.displayName]),
+  const shortNameByUserId = new Map(
+    players.map((player) => [String(player.userId), player.shortName]),
   );
 
   const orderedUserIds = [...players]
@@ -239,7 +239,7 @@ export function AccumulatedPointsLineChart({
           "grid",
           "axes",
           makeLinesLayer(activeAccent),
-          makeEndLabelsLayer(displayNameByUserId),
+          makeEndLabelsLayer(shortNameByUserId),
         ]}
         theme={nivoTheme}
         enableGridX={false}

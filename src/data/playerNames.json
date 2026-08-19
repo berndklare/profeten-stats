@@ -1,14 +1,14 @@
 {
-  "266932": "Bernd Thomas",
-  "8289974": "Fredrik",
-  "10254970": "Tuva",
-  "8816309": "Anne Mathilde",
-  "6839083": "Torill",
-  "12490218": "Aron",
-  "171508": "Bernd",
-  "643505": "Carl",
-  "3827743": "Anna Lisa",
-  "6522849": "Torun",
-  "11248082": "Einar",
-  "10523972": "Anna"
+  "266932": { "displayName": "Bernd Thomas", "shortName": "BT" },
+  "8289974": { "displayName": "Fredrik", "shortName": "Fredrik" },
+  "10254970": { "displayName": "Tuva", "shortName": "Tuva" },
+  "8816309": { "displayName": "Anne Mathilde", "shortName": "AM" },
+  "6839083": { "displayName": "Torill", "shortName": "Torill" },
+  "12490218": { "displayName": "Aron", "shortName": "Aron" },
+  "171508": { "displayName": "Bernd", "shortName": "Bernd" },
+  "643505": { "displayName": "Carl", "shortName": "Carl" },
+  "3827743": { "displayName": "Anna Lisa", "shortName": "AL" },
+  "6522849": { "displayName": "Torun", "shortName": "Torun" },
+  "11248082": { "displayName": "Einar", "shortName": "Einar" },
+  "10523972": { "displayName": "Anna", "shortName": "Anna" }
 }

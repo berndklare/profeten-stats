@@ -28,6 +28,10 @@ const DISPLAY_NAME_BY_USER_ID = new Map(
   ROSTER.map((entry) => [entry.userId, entry.displayName]),
 );
 
+const SHORT_NAME_BY_USER_ID = new Map(
+  ROSTER.map((entry) => [entry.userId, entry.shortName]),
+);
+
 const DETAIL_BY_MATCH_ID = new Map<number, OvertimeLossDetailRow[]>();
 for (const row of detail) {
   const rows = DETAIL_BY_MATCH_ID.get(row.matchId) ?? [];
@@ -85,7 +89,10 @@ function segmentsForUser(userId: number): RankedBarSegment[] {
   });
 }
 
-type DisplayRow = OvertimeLossSummaryRow & { displayName: string };
+type DisplayRow = OvertimeLossSummaryRow & {
+  displayName: string;
+  shortName: string;
+};
 type SortColumn = "totalPointsLost" | "affectedMatchCount";
 type SortDirection = "asc" | "desc";
 
@@ -98,6 +105,7 @@ const displayRows: DisplayRow[] = summary
   .map((row) => ({
     ...row,
     displayName: DISPLAY_NAME_BY_USER_ID.get(row.userId) ?? "",
+    shortName: SHORT_NAME_BY_USER_ID.get(row.userId) ?? "",
   }))
   .sort((a, b) => {
     const diff = b.totalPointsLost - a.totalPointsLost;
@@ -192,7 +200,7 @@ export function OvertimeLossesPage() {
       <RankedBarChart
         items={displayRows}
         getSegments={(row) => segmentsForUser(row.userId)}
-        getLabel={(row) => row.displayName}
+        getLabel={(row) => row.shortName}
         isActive={(row) => row.userId === selectedUserId}
         ariaLabel="Poeng tapt i overtid per deltaker"
       />

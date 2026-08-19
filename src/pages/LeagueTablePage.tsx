@@ -8,17 +8,18 @@ import { useMemo, useState } from "react";
 import { useIdentity } from "../components/IdentityProvider/IdentityProvider";
 import { RankedBarChart } from "../components/RankedBarChart/RankedBarChart";
 import { StatCard, type StatCardSide } from "../components/StatCard/StatCard";
-import { getPlayerDisplayName } from "../data/playerNames";
+import { getPlayerDisplayName, getPlayerShortName } from "../data/playerNames";
 import leagueTable from "../data/stats/leagueTable.json";
 import type { LeagueTableRow } from "../types/stats/leagueTable";
 import styles from "./LeagueTablePage.module.css";
 
-type DisplayRow = LeagueTableRow & { displayName: string };
+type DisplayRow = LeagueTableRow & { displayName: string; shortName: string };
 
 const displayRows: DisplayRow[] = (leagueTable as LeagueTableRow[]).map(
   (row) => ({
     ...row,
     displayName: getPlayerDisplayName(row.userId, row.userName),
+    shortName: getPlayerShortName(row.userId, row.userName),
   }),
 );
 
@@ -136,7 +137,7 @@ export function LeagueTablePage() {
       <RankedBarChart
         items={displayRows}
         getValue={(row) => row.totalPoints}
-        getLabel={(row) => row.displayName}
+        getLabel={(row) => row.shortName}
         isActive={(row) => row.userId === selectedUserId}
         ariaLabel="Poengsum per deltaker"
       />

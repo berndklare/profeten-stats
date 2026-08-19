@@ -30,7 +30,7 @@ interface BumpSerieDatum {
   data: BumpDatumPoint[];
 }
 
-const MARGIN = { top: 24, right: 150, bottom: 32, left: 32 };
+const MARGIN = { top: 24, right: 100, bottom: 32, left: 32 };
 const RANK_TICKS = Array.from({ length: 12 }, (_, index) => index + 1);
 const MAX_VISIBLE_MATCHES = 10;
 // d3's scalePoint outer padding, used for both Bump's x- and y-scale.
@@ -160,8 +160,8 @@ export function LeagueBumpChart({
     .map((player) => String(player.userId));
   const hasActivePlayer = activeUserIds.length > 0;
 
-  const displayNameByUserId = new Map(
-    players.map((player) => [String(player.userId), player.displayName]),
+  const shortNameByUserId = new Map(
+    players.map((player) => [String(player.userId), player.shortName]),
   );
 
   const orderedUserIds = [...players]
@@ -294,7 +294,7 @@ export function LeagueBumpChart({
                   activePointBorderWidth={0}
                   inactivePointBorderWidth={0}
                   endLabel={(serie) =>
-                    displayNameByUserId.get(serie.id) ?? serie.id
+                    shortNameByUserId.get(serie.id) ?? serie.id
                   }
                   endLabelPadding={8}
                   endLabelTextColor="var(--gray-12)"

@@ -31,7 +31,7 @@ interface RankedBarDatum {
   label: string;
 }
 
-const MARGIN = { top: 16, right: 32, bottom: 28, left: 110 };
+const MARGIN = { top: 16, right: 32, bottom: 28, left: 70 };
 const TOTAL_LABEL_OFFSET = 8;
 const TOOLTIP_Z_INDEX = 40;
 const TOOLTIP_CURSOR_OFFSET = 12;
